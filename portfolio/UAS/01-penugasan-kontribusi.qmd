@@ -5,11 +5,11 @@ title: "Penugasan dan Kontribusi"
 [Indeks](index.qmd) · [Contoh](../../examples/UAS/01-penugasan-kontribusi.qmd)
 
 
-**Tim, tema, periode dan tautan repo resmi:** Tim 01, tema 01 *AI for Learning*, Minggu 1–3 proyek KIPP (Des 2026). Repo resmi: [azral1962/kipp-triune-academic-commons](https://github.com/azral1962/kipp-triune-academic-commons).
+**Tim, tema, periode dan tautan repo resmi:** Tim 01, tema 01 *AI for Learning*, proyek 21 hari (Minggu 1–3); kontribusi K-L01 saya dikerjakan 5–7 Des 2026. Repo resmi: [azral1962/kipp-triune-academic-commons](https://github.com/azral1962/kipp-triune-academic-commons).
 
 | ID artefak / alur belajar | Kebutuhan pengguna dan bukti discovery | Penulis/peran tiap anggota | Issue dan PR | Status |
 |---|---|---|---|---|
-| K-L01 *Prinsip belajar efektif menggunakan AI* (tema 01, alur belajar AI untuk belajar) | Mahasiswa yang memakai chatbot untuk mengambil jawaban sering merasa paham padahal belum bisa mengerjakan sendiri (paham semu). [Isi: ringkas temuan minimal 3 calon pengguna tim, sesuai catatan discovery Tim 01] | **Farrel Garuda Haryono (18225121):** penulis artefak Knowledge K-L01. Anggota lain Tim 01: Agastya (S-L01 Skill), Banu (P-L01 Prompt), Rosi (C-L01 Kasus dan koordinasi), Tirta dan Athaillah (catatan pilot dan data kasus) | [PR #23 K-L01](https://github.com/azral1962/kipp-triune-academic-commons/pull/23); review K-P02 di [PR #28](https://github.com/azral1962/kipp-triune-academic-commons/pull/28) | PR #23: terbuka, sudah direview Tim 02 dan direvisi; [Isi: ubah ke "merged" bila sudah di-merge]. Kendala: menunggu persetujuan workflow dan merge dari koordinator |
+| K-L01 *Prinsip belajar efektif menggunakan AI* (tema 01, alur belajar AI untuk belajar) | Mahasiswa yang memakai chatbot untuk mengambil jawaban sering merasa paham padahal belum bisa mengerjakan sendiri (paham semu). Kebutuhan dirumuskan dari masalah yang didukung literatur (Bastani dkk., 2025; Roediger & Karpicke, 2006) dan dari rencana discovery Tim 01 (wawancara anonim R01 dan seterusnya) yang dikelola Rosi di file kasus [C-L01](https://github.com/azral1962/kipp-triune-academic-commons/blob/main/topics/01-ai-learning/04-case-studies/01-04-01-c-l01.qmd). Saya tidak menyalin hasil wawancara karena data mentahnya disimpan di Drive tim dan hanya versi anonim yang boleh masuk repo | **Farrel Garuda Haryono (18225121):** penulis artefak Knowledge K-L01. Anggota lain Tim 01: Agastya (S-L01 Skill), Banu (P-L01 Prompt), Rosi (C-L01 Kasus dan koordinasi), Tirta dan Athaillah (catatan pilot dan data kasus) | [PR #23 K-L01](https://github.com/azral1962/kipp-triune-academic-commons/pull/23); [review K-P02 di PR #28](https://github.com/azral1962/kipp-triune-academic-commons/pull/28#pullrequestreview-6210411052) | PR #23: **sudah di-merge ke `main`** setelah direview Tim 02 dan direvisi. Review K-P02 sudah dikirim |
 
 **Bagian yang saya kerjakan dan perubahan yang dapat diperiksa:**
 
@@ -17,7 +17,7 @@ title: "Penugasan dan Kontribusi"
 - Memverifikasi lima referensi dengan membuka DOI ke halaman aslinya dan menghitung ulang angka contoh (9/108 ≈ 8,3% dan 40/135 ≈ 29,6%).
 - Merevisi soal latihan 2 agar angkanya tidak sama dengan soal pre-test Form A.
 - Merevisi latihan setelah review Tim 02: kunci jawaban dilipat dan mahasiswa diminta menulis jawaban serta alasannya dulu.
-- Meninjau artefak Tim 12 (K-P02) di PR #28 sebagai reviewer silang.
+- Meninjau artefak Tim 12 (K-P02) di PR #28 sebagai reviewer silang ([tautan review](https://github.com/azral1962/kipp-triune-academic-commons/pull/28#pullrequestreview-6210411052)).
 - Menyusun pesan TAIDA dalam bentuk paper dan slide deck (lihat [Showcase](03-showcase.qmd)).
 
 Status PR dan status review di atas ditulis sesuai keadaan per 7 Des 2026.
