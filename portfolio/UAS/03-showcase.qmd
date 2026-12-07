@@ -27,10 +27,13 @@ title: "Showcase dan Hasil"
 
 Tiga masalah yang diangkat: **masalah yang penting** (AI bisa melemahkan belajar bila menggantikan usaha berpikir), **masalah akademik** (paham semu dan kesalahan seperti *base-rate neglect*), dan **masalah kontribusi** (mengubah pengetahuan menjadi materi yang bisa dipakai teman, diperiksa tim lain, dan terpercaya).
 
-**Peran II, CI, dan AI.** [Isi: jelaskan peran II (kecerdasan individu: mencoba sendiri, menghitung, memeriksa sumber), CI (kecerdasan kolektif: review silang Tim 02 dan Tim 12) dan AI (Claude sebagai pendukung penyusunan dan pengecekan) sesuai definisi di materi kuliah]
+**Peran II, CI, dan AI.** **II (kecerdasan individu):** saya menulis, menghitung ulang angka Bayes, dan memeriksa lima referensi satu per satu sampai paham alasannya. **CI (kecerdasan kolektif):** review silang Tim 02 mengubah format latihan, dan saya ikut meninjau Tim 12; kualitas artefak naik karena dilihat orang lain. **AI (kecerdasan artifisial):** Claude membantu menyusun kerangka dan draf serta mencari referensi, tetapi kebenaran isi, angka, dan keputusan akhir ada pada saya dan reviewer. (Istilah mengikuti visi charter proyek: kecerdasan individu, kolektif, dan artifisial.)
 
 **Hasil uji dan perubahan.** Review silang Tim 02 menghasilkan perbaikan format latihan (kunci dilipat dan menulis jawaban dulu). Angka Bayes dihitung ulang oleh reviewer dengan hasil sama. Soal latihan 2 diganti agar tidak sama dengan pre-test. Rincian ada di [Review dan Uji](02-review-dan-uji.qmd).
 
 **Dampak dan keterbatasan.** K-L01 memberi mahasiswa cara belajar dengan AI yang konkret dan bisa diperiksa. Keterbatasannya: contoh "AI jawaban vs AI tutor" masih ilustrasi, belum transkrip uji asli; bukti Bastani dkk. berasal dari siswa SMA; dan K-L01 belum diuji pada mahasiswa lain.
 
-**Pertanyaan dan saran dari tim lain, jawaban, dan tindak lanjut:** [Isi setelah showcase: satu pertanyaan substantif dan satu saran dari reviewer tim lain, jawaban saya, dan tindak lanjut]
+**Pertanyaan dan saran dari tim lain, jawaban, dan tindak lanjut:** Saat berkas ini ditulis belum ada pertanyaan atau saran resmi dari tim lain yang saya terima untuk showcase, jadi tidak saya isi dengan karangan. Persiapan saya (bukan catatan dari tim lain):
+
+- *Pertanyaan yang mungkin muncul:* "Apa buktinya K-L01 membuat mahasiswa benar-benar belajar?" Jawaban saya: belum ada bukti dari uji pengguna khusus K-L01. Yang ada baru pemeriksaan angka, sumber, dan review silang, dan temuan Bastani dkk. (2025) berasal dari siswa SMA.
+- *Tindak lanjut yang saya rencanakan:* mengganti contoh ilustrasi "AI jawaban vs AI tutor" dengan transkrip uji asli dari prompt tutor tim, lalu mengujinya pada pengguna di luar tim.
