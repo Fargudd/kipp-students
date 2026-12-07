@@ -5,11 +5,20 @@ title: "Review, Uji Pengguna, dan Revisi"
 [Indeks](index.qmd) · [Contoh](../../examples/UAS/02-review-dan-uji.qmd)
 
 
-**ID artefak, PR, dan hasil validasi:** [Tautkan].
+**ID artefak, PR, dan hasil validasi:** K-L01, [PR #23](https://github.com/azral1962/kipp-triune-academic-commons/pull/23). Skrip validasi repo (`check_artifacts.py`) lulus pada berkas K-L01. Workflow otomatis di PR menunggu persetujuan koordinator. [Isi: hasil Checks setelah disetujui]
 
 | Bukti | Temuan/masukan | Tindakan dan hasil revisi | Kontributor dan tautan |
 |---|---|---|---|
-| Review lintas tim | [Isi reviewer, tanggal, komentar substantif] | [Isi] | [Isi] |
-| Uji pengguna di luar tim | [Isi tugas, minimal 2 pengguna, hasil dan batas uji] | [Isi] | [Isi] |
+| Review lintas tim (diterima) | Reviewer Tim 02 (akun `vescentongit`, 6 Des 2026) menghitung ulang tabel Bayes dan mendapat hasil sama (9/108 ≈ 8,3% pada contoh dan 40/135 ≈ 29,6% pada latihan). Komentar substantif: kunci langsung terlihat setelah soal sehingga mahasiswa bisa tidak mencoba dulu. Disarankan kunci dilipat dalam `<details>` dan mahasiswa diminta menulis jawaban serta alasan (untuk Soal 2: kelompok yang jadi penyebut) sebelum membuka kunci. | Saran diterapkan di branch yang sama: kunci kedua soal dilipat, ditambah instruksi menulis jawaban dulu, serta pengingat agar mahasiswa memperhatikan arah peluang. Angka dan kunci tidak berubah. Skrip validasi tetap lulus. | `vescentongit` (Tim 02); Farrel; [PR #23](https://github.com/azral1962/kipp-triune-academic-commons/pull/23) |
+| Review lintas tim (diberikan) | Saya meninjau K-P02 (Tim 12) di PR #28: semua hitungan (total berbobot, 10 sel uji sensitivitas, Pareto 67,5%) cocok; referensi ditemukan. Temuan: sisa penanda `[ISI]` dan `[TODO]`, blok review ganda di akhir berkas, status "in-review" yang bertentangan, serta angka kasus yang belum bisa dicocokkan karena C-P01 masih kerangka. | Keputusan yang saya usulkan: *Request changes* untuk perbaikan teknis, lalu Approve setelah diperbaiki. [Isi: tautan komentar review setelah dikirim, dan tindak lanjut Tim 12] | Farrel; Tim 12; [PR #28](https://github.com/azral1962/kipp-triune-academic-commons/pull/28) |
+| Perbaikan sebelum review | Soal latihan 2 sama persis dengan soal pre-test Form A. | Angka soal 2 diganti (5% populasi, sensitivitas 80%, positif palsu 10%, hasil 40/135 ≈ 29,6%) dan kunci disesuaikan. Referensi ditandai terverifikasi setelah DOI dicek satu per satu. | Farrel; commit pada [PR #23](https://github.com/azral1962/kipp-triune-academic-commons/pull/23) |
+| Uji pengguna di luar tim | [Isi tugas, minimal 2 pengguna di luar tim, hasil dan batas uji. Belum ada data uji pengguna K-L01 pada bahan saya; isi bila sudah dilakukan] | [Isi] | [Isi] |
 
-Cantumkan sumber yang diperiksa dan deklarasi AI: alat, tujuan, keluaran yang dipakai/ditolak, pemeriksaan manusia dan keterbatasan. Jangan publikasikan data pribadi atau materi tanpa izin.
+**Sumber yang diperiksa dan deklarasi AI:**
+
+- **Sumber:** Roediger & Karpicke (2006), Bastani dkk. (2025), Gigerenzer & Hoffrage (1995), Dunlosky dkk. (2013), Rozenblit & Keil (2002). Semuanya dibuka lewat DOI dan dicocokkan dengan halaman aslinya.
+- **Alat AI:** Claude (Anthropic, Sonnet 5.5).
+- **Tujuan:** menyusun kerangka dan draf teks K-L01, menyusun draf paper dan slide TAIDA, merapikan template portofolio, serta membantu memeriksa hitungan dan mencari referensi.
+- **Keluaran yang dipakai/ditolak:** draf teks dan contoh angka dipakai setelah dibaca dan disesuaikan; angka soal latihan 2 diganti karena bentrok dengan pre-test; klaim yang tidak bisa diverifikasi tidak dipakai (contoh perbandingan "AI jawaban vs AI tutor" ditandai sebagai ilustrasi, bukan transkrip uji).
+- **Pemeriksaan manusia dan keterbatasan:** referensi dibuka manual; angka Bayes dihitung ulang manual dan oleh reviewer Tim 02. K-L01 belum diuji pada mahasiswa lain, sehingga klaim efektivitas belum terbukti.
+- **Data pribadi:** tidak ada data pribadi atau materi tanpa izin yang dibagikan ke AI atau dipublikasikan.
