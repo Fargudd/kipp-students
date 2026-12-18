@@ -1,7 +1,8 @@
 ---
-title: "Laporan UTS KIPP - Sesi 1"
-subtitle: "Memimpin diri dan terus belajar"
-author: "Farrel Garuda Haryono"
+title: "Laporan UTS KIPP 2026 — Versi 2.0"
+subtitle: "Sesi 1 — Kasus 1"
+author: "Farrel Garuda Haryono — 18225121"
+date: "2026-12-18"
 lang: id
 status: "Selesai"
 format:
@@ -16,150 +17,669 @@ execute:
 | Elemen | Keterangan |
 |---|---|
 | Nama mahasiswa | Farrel Garuda Haryono |
-| NIM | 18225121 |
-| Kelas | K29 / S1 Sistem dan Teknologi Informasi (STEI-K ITB) |
-| Tanggal pelaksanaan | 15 Oktober 2026 |
-| Nomor/judul kasus | Sesi 1: Memimpin diri dan terus belajar |
-| Target | Diri mahasiswa (Farrel Garuda Haryono); tokoh pembanding Budi (ID: K1-02) |
-| Versi bank/paket | Bank 2.0; paket individual 2.0 |
-| Sumber penugasan | kasus_1_18225121.zip dan PENUGASAN.md |
-| Modalitas | Teks (Simulasi interaktif dan refleksi mandiri) |
-| Konteks nyata/fiktif | Nyata (pengembangan diri mahasiswa dalam manajemen tugas akademik dan kuliah) |
-| Kelengkapan transkrip | Lengkap (mencakup dialog identifikasi, perencanaan, simulasi, uji ulang, dan refleksi) |
-| Nama laporan menurut paket | hasil_1_18225121.qmd |
-| Konfirmasi identitas/ringkasan | Konfirmasi identitas NIM 18225121 disetujui |
+| NIM | 18225121 (data penugasan, bukan verifikasi identitas) |
+| Kelas dan tanggal | K-01; 18 Desember 2026 |
+| Nomor/judul kasus | Sesi 1; Kasus 1 — Memimpin diri dan terus belajar |
+| Nama dan ID target | Diri mahasiswa; pembanding Budi (K1-02) |
+| Versi bank/aturan penugasan | Bank 2.0; paket 2.0; penugasan dalam PENUGASAN.md (kasus_1_18225121.zip) |
+| Modalitas | Teks. Jawaban mahasiswa diketik langsung di chat, bukan transkripsi suara. |
+| Alat | Claude (Anthropic) sebagai fasilitator dan pemeran Budi |
+| Kasus nyata/fiktif | Nyata (kejadian penundaan slide presentasi mata kuliah) |
+| Kelengkapan transkrip | Lengkap, dari identifikasi (AI001) sampai konfirmasi (U026). Teks pengantar sebelum sesi (pembacaan paket ZIP dan aturan main) tidak disalin sebagai giliran. |
+| Catatan versi | Sesi ini dijalankan ulang pada 18 Desember 2026 atas arahan dosen melalui asisten, dan menggantikan versi laporan 15 Oktober 2026 (versi lama tetap ada di riwayat git). |
 
 # B) Kasus dan Tujuan
 
 ## Kasus dan tujuan tindakan
-Kasus 1 berfokus pada kemampuan memimpin diri sendiri (*self-leadership*) dalam menghadapi hambatan belajar atau pengembangan kemampuan baru di perkuliahan Sistem dan Teknologi Informasi. Target utama adalah diri mahasiswa sendiri (Farrel), sedangkan Budi (K1-02) bertindak sebagai tokoh pembanding yang memiliki kecenderungan resistensi terhadap perubahan metode kerja dan ketergantungan pada prosedur lama.
 
-| Unsur | Isi |
-|---|---|
-| Tujuan komunikasi/tindakan | Mengatasi hambatan penundaan (*procrastination*) dan kurangnya struktur waktu dalam pengerjaan tugas pemrograman/proyek, serta membangun kedisiplinan berbasis prosedur operasional yang jelas. |
-| Keadaan awal | Mahasiswa sering merasa kewalahan menghadapi beban tugas yang datang bersamaan (tugas pemrograman, laporan ERP, dan kuis) tanpa jadwal prioritas yang terstruktur. |
-| Indikator keberhasilan | Terbentuknya jadwal harian terstruktur, berkurangnya waktu penundaan tugas, serta kemampuan menjelaskan alasan perubahan metode kepada rekan/pembanding. |
-| Batas dan pilihan target | Tidak memaksakan perubahan drastis sekaligus; bertahap melalui pemecahan sub-tugas (*micro-tasking*). |
-| Tenggat | 1 minggu ke depan (evaluasi berkala). |
+**Brief kasus:** "Pilih satu kemampuan yang ingin Anda kembangkan agar lebih berguna dalam kuliah, kerja atau kehidupan. Kita akan memeriksa cara Anda memimpin diri ketika menghadapi hambatan belajar."
+
+**Konteks (U003, U004):** Mahasiswa memilih kemampuan manajemen waktu dan konsistensi belajar mandiri, khususnya membagi proyek besar menjadi target mingguan dan menyelesaikannya tanpa menunda. Kejadian pemicunya nyata: slide presentasi mata kuliah yang sudah dicicil lalu ditunda karena terasa belum "sempurna" dan ada distraksi, sehingga baru dikerjakan H-1 malam sampai begadang dan hasilnya kurang maksimal.
+
+**Tujuan dan indikator (U005):** Menyelesaikan draft awal tugas minimal H-3 sebelum tenggat dan meninjau ulang di H-2, agar tidak kejar tayang atau begadang. Indikator: slide minimal 80% selesai di H-3, tanpa begadang di H-1, dan merasa cukup siap saat presentasi. Evaluasi setelah dua tugas atau presentasi berikutnya (sekitar 2–3 minggu).
 
 ## Profil awal komunikator
 
-| Unsur | Laporan/dugaan awal | Bukti/ID | Kepastian dan batas |
+| Unsur | Laporan/dugaan awal | Bukti | Tingkat kepastian |
 |---|---|---|---|
-| Persepsi/SWOT subjektif | Kekuatan: motivasi tinggi memahami AI dan Sistem Informasi. Kelemahan: manajemen waktu dan distraksi tugas paralel. Peluang: pemanfaatan tools manajemen tugas. Ancaman: kelelahan mental (*burnout*). | Laporan diri mahasiswa | Laporan mandiri (subjektif) |
-| Attitude | Menghargai efisiensi tetapi sering merasa cemas saat tenggat berdekatan. | U001 | Berdasarkan refleksi awal |
-| Knowledge | Memahami konsep dasar manajemen waktu tetapi kurang konsisten dalam eksekusi operasional. | U001 | Berdasarkan evaluasi mandiri |
-| Skill | Mampu menyusun kode dan laporan, namun lemah dalam penjadwalan jangka menengah. | U003 | Berdasarkan kebiasaan pengerjaan tugas |
-| Preferensi/MBTI jika dilaporkan | INTJ (berdasarkan preferensi analitis dan kemandirian terstruktur). | Laporan diri | Laporan diri / bukan diagnosis klinis |
-| Peran, karakter, kultur/ko-kultur | Mahasiswa STEI-K ITB dengan budaya akademik berbasis teknik dan keteknikan sistem. | Identitas akademik | Fakta institusional |
+| SWOT subjektif | Kekuatan/peluang: sadar pola tunda dan sudah pernah memakai pemanasan singkat (U004, U006, U010). Kelemahan/ancaman: regulasi diri saat bosan atau idle diduga lemah (U006). | U004, U006, U010 | Sementara; laporan diri |
+| Attitude | Yakin: bias perfeksionisme ("draft harus sempurna dulu"). Dugaan: standar sempurna dipakai sebagai tameng rasa takut dinilai kurang. | U006 | Yakin dan dugaan dipisahkan oleh mahasiswa; sementara |
+| Knowledge | Yakin: tahu konsep time-blocking dan mencicil, tetapi belum punya batas "selesai" yang jelas untuk draft awal. Dugaan: belum terbiasa memecah slide menjadi milestone kecil sejak hari pertama. | U006 | Sementara |
+| Skill | Yakin: bisa memulai dan ngebut di H-1, tetapi belum konsisten menjaga ritme saat ada distraksi. Dugaan: self-regulation saat bosan masih lemah. | U004, U006 | Sementara |
+| Preferensi/MBTI jika dilaporkan | Tidak dilaporkan. | U024 | Tidak ada data; tidak didiagnosis |
+| Karakter, peran, kultur/ko-kultur | Mahasiswa dalam kerja kelompok dan budaya akademik yang menuntut akurasi dan ketepatan waktu. | U024 | Laporan diri; sementara |
 
 ## Dugaan awal profil target dan rencana
 
+Dugaan mahasiswa tentang dirinya (U006) dan rencana awalnya (U007) dicatat sebelum pengungkapan profil Budi dan tidak diubah sesudahnya. Kolom di bawah merangkum rencana mahasiswa ke dalam kerangka TAIDA (interpretasi AI atas U005–U007). Fakta, dugaan, dan pertanyaan validasi dipisahkan: fakta adalah kejadian slide (U004), dugaan adalah isi U006, dan pertanyaan validasi diuji lewat dialog diri dan segmen pembanding.
+
 | TAIDA | Status awal/target | Edukasi A/K/S | Repertoar yang direncanakan | Bukti yang diharapkan |
 |---|---|---|---|---|
-| Target | Memahami hambatan diri dan menyusun metode kerja yang lebih terstruktur. | A: Membuka diri terhadap evaluasi; K: Mempelajari teknik time-boxing; S: Latihan konsistensi harian. | Pertanyaan reflektif, pembuatan jadwal tertulis, simulasi dialog dengan pembanding Budi. | Catatan jurnal harian dan perbandingan respons sebelum/sesudah perbaikan. |
-| Attention | Belum fokus pada prioritas utama akibat banyaknya distraksi tugas kecil. | A: Menyadarkan pentingnya fokus tunggal. | Menyajikan fakta beban tugas secara terbuka. | Pengakuan adanya masalah pengelolaan waktu. |
-| Interest | Mulai tertarik memperbaiki alur kerja setelah melihat ketidakefisienan cara lama. | K: Menjelaskan perbandingan cara manual vs terstruktur. | Memberikan analogi dan contoh nyata pembagian waktu. | Pemahaman terhadap keuntungan metode baru. |
-| Desire | Menunjukkan keinginan kuat menghindari penundaan tugas. | A: Membangun komitmen personal. | Menyusun kontrak waktu pengerjaan tugas harian. | Komitmen tertulis pada jadwal. |
-| Action | Menjalankan uji coba metode *time-boxing* selama 3 hari berturut-turut. | S: Eksekusi langkah kecil. | Penjadwalan blok waktu spesifik di kalender digital. | Laporan penyelesaian sub-tugas tepat waktu. |
+| Target | Draft ≥80% di H-3, tinjau ulang di H-2, tanpa begadang H-1 (U005) | A: lepas dari standar "sempurna dulu"; K: batas selesai draft awal; S: ritme kerja | Outline kasar maksimal 30 menit di hari pertama (U007) | Persentase draft di H-3; tidak begadang |
+| Attention | Dorongan "Nanti aja, masih ada waktu" muncul saat mulai (U004) | A: sadar pola tunda | Pesan ke diri sendiri saat dorongan muncul (U008) | Mulai bekerja pada sesi pertama |
+| Interest | Pengalaman begadang dan hasil kurang maksimal minggu lalu (U004) | K: bukti dari pengalaman sendiri | Mengingat bukti kejadian slide dalam pesan ke diri | Respons terhadap pesan: defensif berkurang |
+| Desire | Ingin tidak lagi kejar tayang (U005) | A: komitmen terhadap target H-3 | Target dan indikator tertulis | Indikator di U005 terpenuhi |
+| Action | Timer 25 menit, HP di luar jangkauan, draft isi utama di H-3, baca ulang di H-2 (U007) | S: eksekusi langkah kecil | Blok kerja bertimer; review H-2 | Ceklis tahap terpenuhi pada tugas nyata (belum teramati) |
 
 # C) Skrip Percakapan
 
-### U001 - Farrel - Identifikasi
-"Halo, nama saya Farrel Garuda Haryono dengan NIM 18225121, mahasiswa program studi Sistem dan Teknologi Informasi STEI-K ITB. Hari ini saya ingin mengevaluasi tantangan saya dalam memimpin diri sendiri, khususnya mengatasi penundaan dalam pengerjaan tugas pemrograman dan laporan kuliah."
+**Transkrip aktual, bukan dialog karangan.** Disalin dari sesi chat pada 18 Desember 2026. Setiap giliran fasilitator (AI) diikuti jawaban mahasiswa (U) dengan nomor yang sama (misalnya AI003 dijawab U003). Penanda tahap dari fasilitator dipertahankan. Segmen Budi (AI012–AI016) adalah pembanding dan bukan bukti perubahan diri mahasiswa.
 
-### AI001 - Fasilitator - Identifikasi
-"Halo Farrel. Selamat datang di Sesi 1. Mari kita identifikasi bersama hambatan utama yang kamu hadapi dalam manajemen waktu dan bagaimana kamu merencanakan perubahannya."
+### AI001 — Fasilitator — Identifikasi
 
-### U002 - Farrel - Rencana
-"Hambatan utama saya adalah sering menunda tugas besar karena merasa kewalahan dengan banyaknya detail yang harus dikerjakan sekaligus, sehingga kedisiplinan waktu saya terganggu."
+**[Tahap A: Identifikasi]**
 
-### AI002 - Fasilitator - Rencana
-"Bagaimana tanggapan rekanmu, Budi (K1-02), yang cenderung mempertahankan cara lama dan menganggap perubahan prosedur sebagai ancaman terhadap standar kerja?"
+Sebutkan: nama lengkap, NIM, kelas, tanggal hari ini, dan modalitas (teks atau suara). Konfirmasi juga bahwa data pada PENUGASAN (Farrel Garuda Haryono, 18225121) memang punya lo.
 
-### U003 - Farrel - Simulasi Awal
-"Saya memahami kekhawatiran Budi bahwa perubahan prosedur bisa menurunkan standar jika tidak dilakukan hati-hati. Namun, cara lama kita membuat banyak tugas menumpuk di akhir. Bagaimana kalau kita coba uji coba metode terstruktur ini dalam skala kecil dulu pada satu modul tugas?"
+### U001 — Farrel — Identifikasi
 
-### AI003 - Budi (K1-02) - Simulasi Awal
-"Cara sekarang sebenarnya sudah jelas dan operasional kita berjalan. Mengapa harus diubah lagi? Nanti justru menambah kerumitan dan risiko standar kerja kita turun."
+Farrel Garuda Haryono, 18225121, K-01, 18 December 2026, sisanya maksudnya gimana?
 
-### U004 - Farrel - Evaluasi Sementara
-"Saya menghargai kekhawatiran Budi terhadap risiko penurunan standar. Oleh karena itu, kita tidak mengubah seluruh sistem sekaligus, melainkan menetapkan tolok ukur dan prosedur pemeriksaan yang jelas di setiap tahap kecil."
+### AI002 — Fasilitator — Identifikasi
 
-### AI004 - Budi (K1-02) - Evaluasi Sementara
-"Jika ada tolok ukur tertulis dan prosedur pemeriksaan yang jelas seperti itu, saya bisa menerimanya asalkan standar kualitas kita tetap terjaga."
+Sisanya cuma dua hal, dan keduanya singkat.
 
-### U005 - Farrel - Uji Ulang
-"Bayangkan minggu depan kita menghadapi tenggat tugas besar yang sama dengan beban ganda. Respons saya adalah langsung memecah tugas menjadi sub-modul dengan tenggat harian yang terikat pada kalender, serta melakukan evaluasi singkat bersama tim setiap sore."
+1. **Modalitas.** Sesi ini kita jalankan lewat teks, artinya lo mengetik jawabannya di chat. Cukup jawab "teks" kalau memang begitu. Kalau lo mau memakai voice-to-text, sebutkan, karena transkripsi suara dicatat berbeda.
+2. **Konfirmasi data.** Nama dan NIM yang lo ketik cocok dengan data di PENUGASAN (Farrel Garuda Haryono, 18225121). Itu cuma data penugasan, bukan verifikasi identitas. Cukup jawab "ya, ini data saya".
 
-### AI005 - Fasilitator - Refleksi
-"Bagus, Farrel. Apa pelajaran utama yang kamu dapatkan dari dialog ini terkait kepemimpinan diri dan interaksi dengan rekan yang skeptis?"
+Jadi balasan lo bisa sesingkat: **"Teks. Ya, ini data saya."**
 
-### U006 - Farrel - Konfirmasi
-"Pelajaran utamanya adalah perubahan tidak boleh dipaksakan secara radikal, melainkan harus diiringi dengan penghormatan pada standar yang sudah ada, penjelasan alasan yang logis, serta penyediaan tolok ukur dan prosedur yang jelas."
+Setelah itu kita masuk ke tahap berikutnya, yaitu brief kasus dan tujuan lo.
+
+### U002 — Farrel — Identifikasi
+
+Teks, Ya, ini data saya
+
+### AI003 — Fasilitator — Kasus dan tujuan
+
+Terima kasih, Farrel. Identitas tercatat: teks, data sesuai PENUGASAN.
+
+**[Tahap B: Kasus dan tujuan]**
+
+Brief Kasus 1 (Memimpin diri dan terus belajar):
+
+> *Pilih satu kemampuan yang ingin Anda kembangkan agar lebih berguna dalam kuliah, kerja atau kehidupan. Kita akan memeriksa cara Anda memimpin diri ketika menghadapi hambatan belajar.*
+
+Kasusnya boleh nyata atau fiktif, tapi harus dinyatakan. Lo juga nggak wajib membuka hal sensitif.
+
+Pertanyaan pertama: **kemampuan apa yang ingin Anda kembangkan, dan mengapa itu penting bagi Anda sekarang?** Sebutkan juga apakah ini kasus nyata atau fiktif.
+
+### U003 — Farrel — Kasus dan tujuan
+
+Status kasus: Kasus nyata.
+Kemampuan yang ingin dikembangkan: Manajemen waktu dan konsistensi belajar mandiri (khususnya membagi proyek besar menjadi target mingguan dan menyelesaikannya tanpa menunda).
+Mengapa penting sekarang: Di fase kuliah dan persiapan kerja, banyak tugas atau materi yang tidak dipandu langkah demi langkah. Menguasai kemampuan ini membantu menjaga kualitas hasil, mengurangi stres menjelang tenggat waktu, dan membuat proses belajar tetap berjalan meski ada hambatan.
+
+### AI004 — Fasilitator — Kasus dan tujuan
+
+Tercatat: kasus nyata, kemampuan yang dikembangkan adalah manajemen waktu dan konsistensi belajar mandiri.
+
+**[Tahap B: lanjutan]**
+
+Jawaban lo masih berupa gambaran umum. Supaya kita bisa memeriksa cara lo memimpin diri, saya butuh contoh yang konkret.
+
+Ceritakan **satu kejadian nyata terakhir** saat lo ingin menyelesaikan sesuatu tetapi menunda atau kehilangan konsistensi. Apa tugasnya, apa yang terjadi, dan apa yang lo pikirkan atau katakan pada diri sendiri saat itu?
+
+### U004 — Farrel — Kasus dan tujuan
+
+Minggu lalu gue menunda menyusun slide presentasi mata kuliah yang sebenarnya sudah dicicil dari awal. Gue merasa materinya belum "sempurna" dan keburu terdistraksi hal lain, jadi baru nyicil H-1 malam hingga begadang dan hasilnya kurang maksimal. Di kepala gue saat itu muncul pikiran, "Nanti aja, masih ada waktu," lalu berubah jadi "Ya udah, yang penting beres."
+
+### AI005 — Fasilitator — Kasus dan tujuan
+
+Terima kasih, contohnya konkret. Yang tercatat dari laporan lo sendiri:
+
+- Slide sudah dicicil dari awal, lalu ditunda karena terasa belum "sempurna" dan ada distraksi.
+- Pengerjaan baru dilanjutkan H-1 malam sampai begadang, dan hasilnya kurang maksimal.
+- Dua kalimat di kepala lo: "Nanti aja, masih ada waktu," lalu "Ya udah, yang penting beres."
+
+**[Tahap B: tujuan dan indikator]**
+
+Pertanyaan berikutnya: **tujuan apa yang ingin lo capai agar kejadian seperti itu tidak terulang, dan apa tanda konkret (indikator) bahwa tujuan itu tercapai?**
+
+Tuliskan dengan kata-kata lo sendiri, dan sebutkan juga kapan lo ingin melihat hasilnya.
+
+### U005 — Farrel — Kasus dan tujuan
+
+Tujuan gue adalah menyelesaikan draft awal tugas minimal H-3 sebelum deadline dan meninjau ulangnya H-2 agar tidak lagi kejar tayang atau begadang.
+
+* Indikator tercapai: slide sudah selesai minimal 80% di H-3, tanpa begadang di H-1, dan saat presentasi gue merasa cukup siap.
+* Waktu evaluasi: setelah 2 tugas atau presentasi berikutnya (sekitar 2–3 minggu ke depan).
+
+### AI006 — Fasilitator — Dugaan profil diri
+
+Tercatat. Tujuan dan indikator lo jelas: draft awal ≥80% di H-3, tinjau ulang di H-2, tanpa begadang H-1, dievaluasi setelah dua tugas (sekitar 2–3 minggu).
+
+**[Tahap B: dugaan profil diri]**
+
+Berdasarkan kejadian slide minggu lalu, **bagaimana lo membaca diri lo sendiri dalam tiga hal ini?**
+
+- **Attitude (A):** keyakinan atau sikap lo terhadap menyelesaikan tugas lebih awal, termasuk arti "sempurna" bagi lo.
+- **Knowledge (K):** apa yang sudah lo tahu, dan apa yang belum, soal cara membagi dan menjadwalkan pekerjaan.
+- **Skill (S):** apa yang sudah bisa lo jalankan, dan apa yang belum konsisten.
+
+Bedakan mana yang lo yakini dan mana yang lo duga. Tulis dengan kata-kata sendiri, dan sebutkan bukti dari kejadian itu kalau ada.
+
+### U006 — Farrel — Dugaan profil diri
+
+* Attitude (A):
+   * Yakin: Gue masih punya bias perfeksionisme—sering menganggap draft harus "sempurna" dulu sebelum lanjut, buktinya slide ditunda padahal sudah dicicil dari awal.
+   * Dugaan: Gue mungkin pakai standar sempurna itu sebagai tameng rasa takut dinilai kurang, bukan sekadar peduli kualitas.
+* Knowledge (K):
+   * Yakin: Gue tahu konsep time-blocking dan nyicil tugas, tapi belum punya batas done yang jelas untuk draft awal.
+   * Dugaan: Gue mungkin belum terbiasa memecah slide menjadi milestone kecil (outline, isi, desain) sejak hari pertama.
+* Skill (S):
+   * Yakin: Gue bisa memulai tugas dan ngebut di H-1, tapi belum konsisten menjaga ritme saat ada distraksi (buktinya baru beres setelah begadang).
+   * Dugaan: Kemampuan self-regulation gue saat menghadapi idle time atau rasa bosan masih lemah.
+
+### AI007 — Fasilitator — Rencana
+
+Tercatat sebagai **laporan diri**, dengan pemisahan yang jelas antara yang lo yakini dan yang lo duga. Dugaan ini disimpan apa adanya dan nggak akan diubah setelah ada pengungkapan apa pun.
+
+**[Tahap B: rencana awal]**
+
+Pertanyaan berikutnya: **apa rencana awal lo untuk memimpin diri sendiri pada tugas berikutnya?** Sebutkan langkah yang mau lo lakukan, dan kapan.
+
+Tuliskan hanya yang benar-benar lo rencanakan, bukan versi yang menurut lo terdengar paling baik.
+
+### U007 — Farrel — Rencana
+
+Rencana awal gue untuk tugas berikutnya:
+
+* Hari pertama dapat tugas: bikin outline kasar dan poin inti (maksimal 30 menit) di catatan.
+* H-3 sebelum deadline: selesaikan draft isi utama minimal 80% tanpa mengutak-atik desain.
+* H-2 sebelum deadline: baca ulang sekali untuk cek alur dan rapikan bagian yang kurang jelas.
+* Saat mulai kerja: set timer 25 menit dan taruh HP di luar jangkauan biar distraksi berkurang.
+
+### AI008 — Fasilitator — Simulasi awal (dialog diri, bagian 1)
+
+Tercatat: rencana awal lo ada empat langkah (outline 30 menit di hari pertama, draft ≥80% di H-3, baca ulang di H-2, dan timer 25 menit dengan HP di luar jangkauan).
+
+**[Tahap C: Simulasi dialog diri, bagian 1]**
+
+Sekarang kita memeriksa cara lo bicara kepada diri sendiri, bukan cuma rencananya.
+
+Bayangkan tugas berikutnya sudah berjalan dan lo berada di H-4. Lo baru buka slide, dan dorongan "Nanti aja, masih ada waktu" muncul lagi.
+
+**Tuliskan pesan yang akan lo kirim kepada diri sendiri pada saat itu**, persis seperti yang akan lo katakan atau tulis, bukan penjelasan tentang pesan itu.
+
+### U008 — Farrel — Simulasi awal (pesan ke diri 1)
+
+"Gue tau ini emang masih H-4, tapi minggu lalu gue udah buktiin kalau 'nanti aja' ujungnya begadang. Set timer 25 menit aja sekarang, taruh HP jauh-jauh, isi poin kasar dulu—nggak usah mikirin sempurna."
+
+### AI009 — Fasilitator — Simulasi awal (dialog diri, bagian 2)
+
+Tercatat sebagai pesan ke diri sendiri (U-diri 1).
+
+**[Tahap C: Simulasi dialog diri, bagian 2]**
+
+Sekarang bayangkan lo yang di H-4 itu **membaca pesan tersebut**. Apa respons yang muncul dalam diri lo? Tuliskan perasaan, pikiran, dan dorongan untuk bertindak (atau menolak) yang muncul.
+
+Jujur saja pada apa yang paling mungkin terjadi pada lo, bukan yang diharapkan terjadi.
+
+### U009 — Farrel — Simulasi awal (respons terhadap pesan ke diri)
+
+* Perasaan: agak defensif dan sedikit malas, tapi juga ada rasa lega karena nggak dihakimi soal begadang kemarin.
+* Pikiran: "Bener juga sih, tapi 25 menit itu nanggung banget kalau otak lagi nggak nyambung—paling ujungnya cuma mindahin teks."
+* Dorongan: condong menunda 5–10 menit dulu buat cek notif/minum, tapi tetap ada dorongan kecil buat buka slide dan ngetik 2–3 bullet asal jalan
+
+### AI010 — Fasilitator — Simulasi awal (dialog diri, bagian 3)
+
+Tercatat: respons lo bercampur, ada defensif dan malas tapi juga lega karena tidak dihakimi. Dorongan lo condong menunda 5–10 menit, tapi ada dorongan kecil untuk membuka slide.
+
+**[Tahap C: Simulasi dialog diri, bagian 3: memeriksa keyakinan]**
+
+Di respons lo muncul satu pikiran: *"25 menit itu nanggung banget kalau otak lagi nggak nyambung, paling ujungnya cuma mindahin teks."*
+
+Periksa keyakinan itu: **apa bukti dari pengalaman lo sendiri bahwa pikiran itu benar, dan apa bukti bahwa pikiran itu tidak sepenuhnya benar?**
+
+Tulis keduanya dengan kata-kata lo, dari kejadian nyata kalau ada.
+
+### U010 — Farrel — Simulasi awal (memeriksa keyakinan)
+
+* Bukti bahwa pikiran itu benar: Beberapa kali pas lagi capek atau kehilangan fokus, gue emang nyalain timer sebentar tapi cuma geser-geser bullet atau copy-paste catatan tanpa ada argumen baru yang benar-benar matang.
+* Bukti bahwa pikiran itu tidak sepenuhnya benar: Di tugas lain yang awalnya gue mulai cuma buat "pemanasan" 15–25 menit, "mindahin teks" itu sering memancing satu kalimat kunci atau kerangka slide yang bikin sesi berikutnya jauh lebih ringan dan nggak berujung begadang.
+
+### AI011 — Fasilitator — Simulasi awal (dialog diri, bagian 4)
+
+Tercatat. Dua sisi bukti lo seimbang: pikiran itu ada benarnya saat lo lelah, tapi dari pengalaman lo sendiri, sesi singkat yang "cuma mindahin teks" sering memancing kerangka yang meringankan sesi berikutnya.
+
+**[Tahap C: Simulasi dialog diri, bagian 4: memperbaiki pesan]**
+
+Pesan awal lo tadi memicu respons defensif dan ada keraguan soal 25 menit. Dengan bukti yang baru lo tulis, **tulis ulang pesan lo kepada diri yang di H-4**, dalam bentuk kalimat yang akan lo katakan, bukan penjelasannya.
+
+Lo boleh mengubah, menambah, atau membuang bagian dari pesan sebelumnya. Setelah itu, sebutkan **satu bagian yang lo ubah dan alasannya.**
+
+### U011 — Farrel — Simulasi awal (pesan ke diri 2, direvisi)
+
+"Kalau lagi capek, pindahkan aja dulu poin-poin kasar ke slide biar kerangkanya kelihatan—nggak perlu dipaksa langsung jadi argumen matang atau sempurna. Taruh HP jauh-jauh, cukup kerjain sebisanya sampai timer bunyi."
+
+* Bagian yang diubah: Mengganti perintah "set timer 25 menit dan isi poin kasar" menjadi fokus memindahkan poin kasar dulu sebagai pemanasan tanpa menuntut hasil akhir.
+* Alasannya: Mengurangi respons defensif terhadap durasi 25 menit dan menyesuaikan ekspektasi dengan bukti bahwa sesi singkat tetap berguna untuk membentuk kerangka.
+
+### AI012 — Fasilitator/Budi — Simulasi awal (segmen pembanding, pembuka)
+
+Tercatat: pesan yang direvisi (U-diri 2), beserta bagian yang lo ubah dan alasannya. Langkah konkret lo sudah ada di rencana awal, jadi bagian dialog diri selesai.
+
+**[Tahap C: Segmen pembanding, Budi (K1-02)]**
+
+Segmen ini **bukan bukti perubahan diri lo**. Gunanya melihat bagaimana orang lain dengan hambatan serupa bisa merespons berbeda.
+
+**Peran:** Budi, teman yang juga pernah punya hambatan mempertahankan latihan kemampuan baru. Lo ngobrol dengannya santai, di sela kuliah.
+
+Budi membuka dengan:
+
+> **Budi:** "Cara sekarang sudah jelas. Mengapa harus berubah?"
+
+**Kirim satu pesan kepada Budi**, seperti yang akan lo katakan kepadanya. Nanti gue balas sebagai Budi, dan lo boleh melanjutkan sekitar 4–6 giliran.
+
+### U012 — Farrel — Segmen pembanding (kepada Budi)
+
+"Emang jalan sih kalau cuma buat beres, Bud. Cuma kemarin gue ngerasa harganya kelewat mahal—begadang H-1 dan hasilnya nggak maksimal. Jadi gue nyoba ubah polanya biar kerangkanya udah aman duluan."
+
+### AI013 — Budi — Segmen pembanding
+
+**[Tahap C: Segmen pembanding, Budi (K1-02)]**
+
+> **Budi:** "Hm, iya sih, begadang terus hasilnya nggak maksimal itu memang nggak enak. Tapi 'kerangka dulu' itu maksudnya gimana? Kalau belum matang sudah dikumpulkan, nanti malah standar kerjanya turun. Memangnya ada cara yang pasti untuk memastikan itu nggak terjadi?"
+
+Balas Budi dengan satu pesan.
+
+### U013 — Farrel — Segmen pembanding (kepada Budi)
+
+"Bukan buat langsung dikumpulin, Bud—kerangka itu cuma checkpoint di H-3 biar nggak mulai dari nol pas mepet. Standarnya tetap dijaga pas sesi review H-2, jadi nggak ada jaminan 100% sempurna di awal, tapi risikonya jauh lebih kecil dibanding kebut semalam."
+
+### AI014 — Budi — Segmen pembanding
+
+**[Tahap C: Segmen pembanding, Budi (K1-02)]**
+
+> **Budi:** "Oke, kalau cuma checkpoint di H-3 dan bukan untuk langsung dikumpulkan, itu lebih masuk akal buat saya. Dan terima kasih sudah jujur bahwa nggak ada jaminan 100%, saya lebih percaya itu daripada janji muluk. Tapi sesi review H-2 itu tolok ukurnya apa? Kalau nggak ada patokan yang jelas, 'cukup bagus' bisa beda-beda tergantung mood hari itu."
+
+Balas Budi dengan satu pesan.
+
+### U014 — Farrel — Segmen pembanding (kepada Budi)
+
+"Patokannya simpel: alurnya nyambung sama rubrik tugas, tiap slide punya satu poin inti, dan angkanya/referensinya valid—jadi bukan sekadar feeling lagi enak atau nggak."
+
+### AI015 — Budi — Segmen pembanding
+
+**[Tahap C: Segmen pembanding, Budi (K1-02)]**
+
+> **Budi:** "Nah, kalau patokannya tertulis begitu (nyambung rubrik, satu poin inti per slide, angka dan referensi valid), saya bisa terima. Itu bisa dicek, bukan perasaan. Tapi satu hal masih mengganjal: kalau di H-2 ternyata ada slide yang nggak lolos patokan itu, sisa waktunya tinggal sedikit. Kamu mau ngapain, dan siapa yang ngecek selain kamu sendiri?"
+
+Balas Budi dengan satu pesan.
+
+### U015 — Farrel — Segmen pembanding (kepada Budi)
+
+"Kalau di H-2 ada slide yang nggak lolos, gue potong bagian yang paling lemah atau pindahin ke appendix dulu biar inti presentasi tetap aman—nggak dirombak total. Untuk pengecekan kedua, gue bakal minta satu teman kelompok atau teman sekelas buat scan 5 menit khusus rubrik dan alurnya."
+
+### AI016 — Budi/Fasilitator — Segmen pembanding (penutup)
+
+**[Tahap C: Segmen pembanding, Budi (K1-02)]**
+
+> **Budi:** "Oke, itu jawaban yang konkret: ada langkah cadangan, ada orang kedua, dan waktunya terbatas lima menit. Saya bisa terima ini untuk dicoba sekali dulu. Satu catatan saja: patokan dan jadwal H-3/H-2 tadi sebaiknya kamu tulis, jangan cuma diucapkan, biar kita sama-sama bisa cek nanti."
+
+Segmen pembanding selesai. Ingat, segmen ini hanya pembanding dan bukan bukti perubahan diri lo.
+
+**[Tahap C: penutup segmen]**
+
+Pertanyaan penutup: **dari percakapan dengan Budi tadi, apa yang perlu lo ubah dari gaya komunikasi lo sendiri?** Tuliskan dengan kata-kata lo, dan sebutkan kutipan atau momen dari percakapan itu yang membuat lo berpikir begitu.
+
+### U016 — Farrel — Simulasi awal (penutup segmen pembanding)
+
+Yang perlu gue ubah adalah kebiasaan menyampaikan rencana secara lisan/ringkas di awal tanpa langsung mengikatnya ke dokumen ceklis yang bisa diverifikasi orang lain. Momen yang bikin gue sadar: saat Budi bilang, "patokan dan jadwal H-3/H-2 tadi sebaiknya kamu tulis, jangan cuma diucapkan, biar kita sama-sama bisa cek nanti."
+
+### AI017 — Fasilitator — Evaluasi sementara
+
+Tercatat. Lo menunjuk satu kebiasaan yang bisa lo ubah (rencana lisan belum terikat ke dokumen yang bisa dicek orang lain), lengkap dengan momen buktinya.
+
+**[Tahap D: Evaluasi sementara]**
+
+Profil Budi belum diungkap. Sebelum itu, saya mau tahu bacaan lo sendiri.
+
+Berdasarkan percakapan tadi, **bagaimana lo membaca status Budi dalam tiga hal ini, dan apa bukti dari ucapannya?**
+
+- **Attitude (A):** sikap atau keyakinannya terhadap perubahan cara kerja.
+- **Knowledge (K):** apa yang ia tahu dan belum ia tahu.
+- **Skill/dukungan (S):** apa yang ia butuhkan supaya bisa menjalankannya.
+
+Tambahkan juga **satu revisi** terhadap bacaan lo di awal percakapan, kalau ada. Jawaban ini akan disimpan apa adanya sebelum profilnya diungkap.
+
+### U017 — Farrel — Evaluasi sementara
+
+* Attitude (A): Skeptis tapi terbuka pada bukti—awalnya mempertahankan cara lama, lalu mau menerima checkpoint H-3 setelah ada kejelasan risiko dan kejujuran tanpa janji muluk.
+* Knowledge (K): Sudah paham bahaya begadang, standar kerja yang turun, dan bias mood saat menilai "cukup bagus", tapi awalnya belum tahu cara menerjemahkan review menjadi kriteria yang bisa dicek.
+* Skill/dukungan (S): Butuh patokan tertulis (rubrik, 1 poin inti per slide, validitas angka/referensi), rencana cadangan saat H-2 gagal, peer-check singkat 5 menit, dan jadwal H-3/H-2 yang terdokumentasi.
+* Revisi bacaan awal: Menambahkan bahwa "menunda/mempertahankan cara lama" pada gue bukan cuma soal perfeksionisme pas nulis, tapi juga kurangnya artefak ceklis bersama untuk mengunci komitmen waktu sejak awal.
+
+### AI018 — Fasilitator — Uji ulang (hipotetis, 1)
+
+Tercatat apa adanya, termasuk revisi bacaan lo, dan disimpan sebelum profil Budi diungkap.
+
+**[Tahap E: Uji ulang diri (hipotetis)]**
+
+Situasi ini hipotetis dan dibuat dari hal yang lo sebut sendiri: lo menduga kemampuan mengatur diri saat **bosan atau ada waktu kosong** masih lemah.
+
+Bayangkan pada tugas berikutnya sekarang **H-3**. Draft lo baru sekitar 40%, bukan 80%. Lo duduk di depan laptop, merasa bosan, dan notifikasi di HP yang ada di luar jangkauan mulai terdengar berkali-kali.
+
+**Tuliskan respons yang akan lo jalankan sekarang**, langkah demi langkah dan bukan sekadar niat. Apa yang lo lakukan dalam 30 menit pertama, dan apa yang lo lakukan terhadap target 80% yang terlanjur meleset?
+
+### U018 — Farrel — Uji ulang (hipotetis, 1)
+
+30 menit pertama:
+
+* Menit 0–2: Biarkan HP di luar jangkauan, nyalakan Do Not Disturb (tidak perlu bangkit untuk mengecek notif).
+* Menit 2–17: Isi poin-poin kasar pada slide yang masih kosong sesuai rubrik—fokus satu poin inti per slide, tanpa peduli desain atau kesempurnaan kalimat.
+* Menit 17–25: Lanjutkan ke bagian angka/referensi yang belum terisi (tandai yang masih ragu agar tidak macet).
+* Menit 25–30: Hitung ulang progress aktual (berapa persen slide yang sudah punya isi inti) dan catat bagian mana yang akan dipotong atau dipindah ke appendix bila perlu.
+
+Sikap terhadap target 80% yang meleset:
+
+* Turunkan target checkpoint H-3 menjadi 60–65% inti terisi (bukan memaksa kejar 80% lewat begadang), lalu geser sisa polish ke sesi review H-2 dengan batas scan 5 menit bersama teman bila diperlukan.
+
+### AI019 — Fasilitator — Uji ulang (hipotetis, 2)
+
+Tercatat sebagai respons uji ulang (hipotetis): langkah 30 menit lo, plus sikap menurunkan target checkpoint H-3 menjadi 60–65% dan menggeser sisa ke review H-2.
+
+**[Tahap E: Uji ulang diri, lanjutan]**
+
+Pertanyaan berikutnya: **apa alasan lo memilih urutan langkah dan keputusan menurunkan target itu, dan apa indikator yang akan lo pakai untuk menilai bahwa respons itu berhasil?**
+
+Sebutkan juga **satu risiko** dari keputusan menurunkan target ke 60–65%, dan bagaimana lo menjaganya agar tidak berubah menjadi pembenaran untuk menunda.
+
+### U019 — Farrel — Uji ulang (hipotetis, 2)
+
+* Alasan urutan langkah & turun target: Memutus kebuntuan dulu dengan mengisi bagian kosong tercepat (bukan memaksa sempurna), lalu menyesuaikan target ke 60–65% agar tetap realistis tanpa memicu begadang H-1.
+* Indikator berhasil: Progress naik minimal 20–25 poin dari 40% di sesi itu, review H-2 lolos patokan rubrik/angka/referensi, dan tidak begadang H-1.
+* Satu risiko: Menjadi kebiasaan "asal 60% lalu beres" yang menumpuk beban berat di H-2/H-1.
+* Cara menjaga agar bukan pembenaran: Mengunci jam mulai review H-2 di jadwal tertulis dan memperlakukan penurunan target sebagai revisi satu kali yang wajib dicatat, bukan batas baku tugas.
+
+### AI020 — Fasilitator — Uji ulang (hipotetis, 3)
+
+Tercatat: alasan, indikator keberhasilan, satu risiko, dan cara lo menjaganya (jam review H-2 dikunci di jadwal tertulis, penurunan target dicatat sebagai revisi satu kali).
+
+**[Tahap E: Uji ulang diri, giliran terakhir]**
+
+Satu kendala baru, masih hipotetis. Sekarang **H-2**, dan lo sudah di sesi review. Slide lo sudah sekitar 65%, tapi **teman yang biasa lo mintai peer-check 5 menit tidak bisa**, dan satu slide kunci masih belum lolos patokan "angka dan referensi valid".
+
+**Apa yang lo lakukan, dan bagaimana lo tetap menjaga patokan yang sudah lo tulis tanpa menurunkan standar?**
+
+### U020 — Farrel — Uji ulang (hipotetis, 3)
+
+* Langkah di H-2:
+   * Pakai timer 15 menit untuk mencari/memverifikasi angka dan referensi slide kunci itu di sumber resmi (jurnal/buku/data kuliah).
+   * Jika tetap tidak terverifikasi sampai waktu habis, pindahkan slide kunci itu ke appendix atau potong klaim angkanya (jangan dipaksa tampil sebagai fakta).
+   * Ganti peer-check 5 menit dengan self-scan memakai ceklis tertulis (rubrik, 1 poin inti/slide, validitas angka & referensi) plus kirim link/screenshot singkat ke satu teman lain di grup/kelas (atau minta cek setelah presentasi/sesi lain jika benar-benar tidak ada).
+* Menjaga patokan tanpa menurunkan standar:
+   * Patokan "angka dan referensi valid" tetap mutlak (tidak boleh dikompromikan dengan asumsi), yang disesuaikan hanya scope presentasi utama (memindahkan bagian yang belum valid, bukan meloloskannya).
+
+### AI021 — Fasilitator — Hasil/refleksi (pengungkapan profil)
+
+Tercatat. Lo menjaga patokan "angka dan referensi valid" tetap mutlak dan hanya menyesuaikan cakupan presentasi, bukan standarnya.
+
+**[Tahap E selesai: uji ulang diri, 3 giliran]**
+
+**[Tahap F: Pengungkapan profil dan hasil]**
+
+Ini ringkasan profil Budi (K1-02), tokoh fiktif dan bukan diagnosis, ditampilkan terpisah dari dugaan lo yang sudah tersimpan.
+
+- **Attitude:** hati-hati dan mengutamakan kepastian. Perubahan dianggap ancaman karena takut standar turun.
+- **Knowledge:** menguasai prosedur lama dan belum tahu alasan atau alternatif metode baru.
+- **Skill/dukungan:** operasional baik, tetapi adaptasi baru memerlukan prosedur dan tolok ukur.
+- **Preferensi (fiktif):** ISTJ, yaitu detail, bukti, dan urutan prosedur.
+- **Kepedulian bagi Budi:** tampak lewat menghargai tanggung jawab, menepati janji, dan menjaga kejelasan prosedur.
+
+Dugaan lo di Tahap D tidak diubah.
+
+Pertanyaan pertama di tahap ini: **bandingkan dugaan lo dengan profil tersebut. Bagian mana yang cocok, bagian mana yang meleset atau belum terbaca, dan apa bukti dari ucapan Budi?**
+
+### U021 — Farrel — Hasil/refleksi (membandingkan dengan profil)
+
+* Cocok: Sikap hati-hati dan takut standar turun (A), paham risiko begadang/standar turun tapi awalnya belum punya kriteria cek (K), serta butuh patokan tertulis, rencana cadangan, dan jadwal terdokumentasi (S). Bukti: Budi bilang "kalau belum matang sudah dikumpulkan, nanti malah standar kerjanya turun", minta tolak ukur jelas agar tidak tergantung mood, dan minta jadwal H-3/H-2 ditulis.
+* Meleset / belum terbaca: Dugaan awal gue belum menangkap dimensi preferensi prosedural/detail ala ISTJ serta kepedulian eksplisit pada kejelasan prosedur dan komitmen tertulis sejak awal. Bukti: Budi menekankan "patokan dan jadwal H-3/H-2 tadi sebaiknya kamu tulis, jangan cuma diucapkan, biar kita sama-sama bisa cek nanti."
+
+### AI022 — Fasilitator — Hasil/refleksi (relasional)
+
+Tercatat. Lo mencocokkan dugaan A, K, dan S dengan profil, dan menunjuk bahwa kepedulian Budi pada kejelasan prosedur dan komitmen tertulis belum terbaca di awal.
+
+**[Tahap F: Relasional]**
+
+Pertanyaan berikut mengikuti protokol sesi: **pesan apa yang membantu atau menghambat rasa dipercaya dan dipedulikan pada Budi, dan apa bukti responsnya?**
+
+Rujuk giliran spesifik dalam percakapan dengan Budi. Lo boleh menyebut lebih dari satu pesan, termasuk yang menghambat kalau ada.
+
+### U022 — Farrel — Hasil/refleksi (relasional)
+
+* Membantu (Giliran 2 — klarifikasi checkpoint & kejujuran risiko): Menegaskan bahwa kerangka H-3 bukan untuk langsung dikumpulkan dan mengakui tidak ada jaminan 100% sempurna di awal. Bukti respons: Budi membalas bahwa itu "lebih masuk akal" dan berterima kasih atas kejujuran tanpa janji muluk.
+* Membantu (Giliran 3 & 4 — kriteria objektif & fallback 5 menit): Memberi patokan cek yang bisa diverifikasi serta langkah cadangan dan orang kedua berdurasi singkat. Bukti respons: Budi menyebutnya "jawaban yang konkret" dan bisa diterima untuk dicoba.
+* Menghambat (Giliran 1 — janji perubahan lisan tanpa artefak): Menyebut rencana "biar kerangkanya udah aman duluan" tanpa langsung menyertakan dokumen/jadwal tertulis. Bukti respons: Budi masih meragukan standar kerja dan di akhir meminta patokan serta jadwal H-3/H-2 ditulis agar bisa dicek bersama.
+
+
+masih ada berapa lagi
+
+### AI023 — Fasilitator — Hasil/refleksi (hasil dan perubahan)
+
+Tercatat: dua pesan yang membantu (giliran 2, 3 dan 4) dan satu yang menghambat (giliran 1), masing-masing dengan bukti respons Budi.
+
+**Sisa sesi: 4 jawaban lagi**, lalu gue susun laporannya.
+
+1. Hasil: perubahan ASK dan SWOT lo, serta pencapaian tujuan (sekarang).
+2. Stimulus yang efektif dan tidak efektif, serta pengaruh preferensi, peran, atau budaya.
+3. Tindak lanjut: langkah, waktu, dan cara evaluasi.
+4. Konfirmasi ringkasan.
+
+**[Tahap F: Hasil dan perubahan]**
+
+**Dari awal sesi sampai sekarang, apa yang berubah pada Attitude, Knowledge, dan Skill lo, dan bagaimana kesimpulan SWOT diri lo sekarang?**
+
+Lalu jawab juga: **apakah tujuan lo (draft ≥80% di H-3, tanpa begadang H-1) tercapai, sebagian, atau belum?** Bedakan yang sudah lo lakukan di sesi ini dari yang baru komitmen atau rencana.
+
+### U023 — Farrel — Hasil/refleksi (hasil dan perubahan)
+
+Perubahan ASK:
+
+* A: Lebih terbuka pada kerangka kasar dan batas risiko, tidak defensif soal pemanasan singkat.
+* K: Paham checkpoint H-3 bukan final dan kriteria review harus objektif (rubrik, 1 poin inti/slide, angka/referensi valid).
+* S: Bisa menyusun pesan revisi, blok 30 menit, fallback H-2 (appendix/verifikasi 15 menit), dan ceklis tertulis.
+
+SWOT Singkat:
+
+* S: Sadar pola tunda, punya kriteria cek & fallback.
+* W: Regulasi saat bosan lemah, rencana lisan sering belum tertulis.
+* O: Ceklis rubrik bersama & peer-check 5 menit.
+* T: Target turun (60–65%) jadi alasan menunda, mitra review absen.
+
+Tujuan (draft ≥80% H-3, tanpa begadang H-1): Belum tercapai.
+
+* Sudah dilakukan: Revisi pesan diri, simulasi dialog & evaluasi Budi, susun skenario 30 menit dan fallback H-2.
+* Komitmen/rencana: Menulis jadwal & ceklis, menjalankan milestone 60–65% di H-3, review H-2, dan eksekusi tugas nyata tanpa begadang.
+
+### AI024 — Fasilitator — Hasil/refleksi (stimulus dan konteks)
+
+Tercatat. Lo menilai tujuan **belum tercapai**: yang sudah ada di sesi ini adalah pesan revisi, simulasi, dan skenario. Eksekusi pada tugas nyata masih berupa komitmen. Pemisahan itu akan dipertahankan di laporan.
+
+**Sisa 3 jawaban.**
+
+**[Tahap F: Stimulus dan konteks]**
+
+Pertanyaan berikutnya: **stimulus mana yang paling efektif dan mana yang kurang efektif, baik pada diri lo maupun pada Budi, dan apa buktinya?**
+
+Jawab juga: **bagaimana preferensi, peran, atau lingkungan lo (misalnya sebagai mahasiswa, kerja kelompok, atau budaya akademik) memengaruhi cara lo memimpin diri?** Kalau lo punya hasil MBTI sendiri dan mau menyebutnya, itu dicatat sebagai laporan diri, tapi nggak wajib.
+
+### U024 — Farrel — Hasil/refleksi (stimulus dan konteks)
+
+* Pada diri sendiri:
+   * Paling efektif: Pemecahan waktu & aturan kecil yang menurunkan gesekan mulai (pemanasan memindahkan poin kasar tanpa menuntut argumen matang, blok 30 menit, serta ceklis rubrik). Buktinya, respons defensif terhadap 25 menit turun setelah pesan direvisi menjadi fokus kerangka dulu.
+   * Kurang efektif: Perintah durasi kaku tanpa konteks energi ("set timer 25 menit" saat lelah) dan target awal 80% di H-3. Buktinya, memicu pikiran "nanggung banget kalau otak lagi nggak nyambung" dan rawan meleset saat bosan.
+* Pada Budi:
+   * Paling efektif: Kejujuran batas risiko, kriteria cek yang bisa diukur, dan fallback prosedural (checkpoint H-3 bukan final, 1 poin inti/slide, angka/referensi valid, peer-check 5 menit, appendix). Buktinya, Budi menyebutnya "lebih masuk akal" dan "jawaban yang konkret".
+   * Kurang efektif: Ajakan perubahan yang terdengar lisan/abstrak tanpa artefak tertulis di awal. Buktinya, Budi meragukan standar kerja di giliran pertama dan meminta jadwal/patokan H-3 & H-2 ditulis.
+
+Pengaruh Preferensi, Peran, dan Lingkungan
+
+* Peran sebagai mahasiswa dan kerja kelompok mendorong kebutuhan akan rubrik, validitas data, serta sinkronisasi antaranggota—sehingga self-regulation lebih kuat saat diikat ke ceklis yang bisa diperiksa orang lain.
+* Budaya akademik yang menuntut akurasi dan ketepatan waktu membuat fallback (memindahkan klaim belum valid ke appendix alih-alih menurunkan standar bukti) terasa lebih masuk akal daripada sekadar mengejar persentase draft.
+* (MBTI diri: tidak dicantumkan / opsional.)
+
+### AI025 — Fasilitator — Hasil/refleksi (tindak lanjut)
+
+Tercatat: stimulus efektif dan kurang efektif pada diri lo dan pada Budi, plus pengaruh peran dan budaya akademik. MBTI tidak dicantumkan.
+
+**Sisa 2 jawaban.**
+
+**[Tahap F: Tindak lanjut]**
+
+Pertanyaan berikutnya: **apa langkah tindak lanjut lo setelah sesi ini?** Sebutkan:
+
+- **Langkah:** apa yang akan lo lakukan.
+- **Waktu:** kapan, dengan tanggal atau hari yang spesifik.
+- **Dukungan:** siapa atau apa yang lo butuhkan.
+- **Cara evaluasi:** bagaimana lo memeriksa bahwa langkah itu berjalan.
+
+Bedakan **rencana** dari yang **sudah dilaksanakan**. Tulis hanya yang benar-benar akan lo lakukan.
+
+### U025 — Farrel — Hasil/refleksi (tindak lanjut)
+
+Sudah dilaksanakan (di sesi ini):
+
+* Revisi pesan pemanasan diri (U-diri 2), simulasi dialog dengan Budi, evaluasi dugaan A-K-S vs. profil, penyusunan blok 30 menit, serta aturan fallback H-2 (appendix & verifikasi 15 menit).
+
+Rencana tindak lanjut (setelah sesi ini):
+
+* Langkah: Membuat dokumen ceklis tertulis berisi rubrik tugas, patokan checkpoint (target 60–65% inti terisi di H-3, review & validasi angka/referensi di H-2), aturan appendix bila ada klaim belum valid, serta menjalankan pemanasan/blok 30 menit (HP di luar jangkauan).
+* Waktu:
+   * Dokumen ceklis & jadwal: Jumat, 18 Desember 2026 (malam ini).
+   * Checkpoint draft (60–65%): H-3 dari tenggat tugas presentasi berikutnya.
+   * Sesi review & fallback (verifikasi 15 menit / appendix): H-2 dari tenggat.
+* Dukungan: Dokumen ceklis/catatan tugas, timer 15–30 menit, mode Do Not Disturb, dan 1 teman kelompok/sekelas untuk peer-check 5 menit (atau Budi sebagai pembanding/pengingat komitmen tertulis).
+* Cara evaluasi: Cek silang kotak centang pada dokumen ceklis (apakah checkpoint H-3 tercatat, apakah setiap slide utama lolos rubrik + angka/referensi valid, apakah ada peer-check 5 menit), dan pastikan tidak ada begadang H-1.
+
+### AI026 — Fasilitator — Konfirmasi
+
+Tercatat. Rencana dan pelaksanaan sudah lo pisahkan dengan jelas.
+
+**Sisa 1 jawaban: konfirmasi.**
+
+**[Tahap G: Konfirmasi ringkasan]**
+
+Periksa ringkasan di bawah ini. Kalau ada yang keliru atau kurang, koreksi sekarang, karena laporan akan disusun dari versi yang lo setujui.
+
+**Identitas:** Farrel Garuda Haryono, NIM 18225121, kelas K-01, 18 Desember 2026, modalitas teks, kasus nyata. Data sesuai PENUGASAN, belum verifikasi identitas.
+
+**Tujuan dan kasus:** mengembangkan manajemen waktu dan konsistensi belajar mandiri. Kejadian pemicunya adalah slide presentasi yang ditunda minggu lalu dan baru dikerjakan H-1 sampai begadang. Targetnya draft ≥80% di H-3 dan review di H-2, dievaluasi setelah dua tugas (sekitar 2–3 minggu).
+
+**Hasil:**
+- Dialog diri: pesan awal (U-diri 1) menimbulkan respons campuran, defensif tapi juga lega. Setelah keyakinan "25 menit nanggung" diperiksa dengan bukti dua sisi, pesan direvisi (U-diri 2).
+- Segmen Budi (pembanding, bukan bukti perubahan diri): Budi menerima checkpoint H-3 setelah ada kejujuran risiko, patokan terukur, dan langkah cadangan, lalu meminta patokan dan jadwal ditulis.
+- Uji ulang (hipotetis): tiga skenario yang lo jawab dengan langkah konkret dan standar "angka dan referensi valid" yang dijaga.
+- Tujuan: **belum tercapai**. Yang ada baru simulasi dan komitmen, belum eksekusi pada tugas nyata.
+
+**Refleksi:** lo menilai perubahan ASK pada tiga hal (lebih terbuka pada kerangka kasar, paham kriteria review harus objektif, dan bisa menyusun pesan revisi, blok 30 menit, serta fallback H-2). Lo juga menyebut kebiasaan yang perlu diubah, yaitu rencana lisan tanpa dokumen tertulis yang bisa dicek orang lain.
+
+**Tindak lanjut:** dokumen ceklis dan jadwal malam ini (18 Des), checkpoint H-3, review H-2, dan evaluasi lewat kotak centang. Satu catatan: lo menyebut Budi sebagai pengingat komitmen, tapi Budi tokoh simulasi, jadi gue tulis di laporan bahwa dukungan nyata dari lo adalah teman kelompok atau teman sekelas.
+
+**Apakah ringkasan ini sudah benar? Koreksi bagian yang keliru, atau jawab "sudah benar".**
+
+### U026 — Farrel — Konfirmasi
+
+sudah benar
 
 # D) Hasil, Evaluasi, dan Refleksi
 
 ## Hasil tujuan dan perubahan SWOT/ASK
 
+**Tujuan: belum tercapai (penilaian mahasiswa, U023).** Yang sudah terjadi di sesi ini adalah pesan ke diri yang direvisi, simulasi dialog dengan Budi, evaluasi dugaan, skenario 30 menit, dan aturan cadangan H-2. Target draft ≥80% di H-3 tanpa begadang di H-1 belum dijalankan pada tugas nyata. Itu masih komitmen dan rencana (U025). Mahasiswa menetapkan evaluasi setelah dua tugas berikutnya (sekitar 2–3 minggu).
+
 | Unsur | Awal | Akhir | Bukti giliran | Jenis bukti dan batas |
 |---|---|---|---|---|
-| Kesimpulan SWOT | Kewalahan oleh tugas paralel, ragu memulai. | Memiliki metode pemecahan tugas (*micro-tasking*) dan prosedur terstruktur. | U002, U004 | Laporan diri dan simulasi dialog |
-| Attitude | Cemas dan defensif terhadap tenggat. | Lebih tenang, menghargai prosedur, dan terbuka pada evaluasi bertahap. | U003, U006 | Observasi respons dialog |
-| Knowledge | Mengetahui manajemen waktu secara teoretis. | Memahami pentingnya tolok ukur operasional dan pembagian sub-tugas. | U004 | Pemahaman konsep terapan |
-| Skill | Lemah dalam konsistensi harian. | Menunjukkan rencana eksekusi *time-boxing* dan evaluasi sore hari. | U005 | Demonstrasi uji ulang |
+| Kesimpulan SWOT | Sadar pola tunda, tetapi perfeksionisme dan ritme H-1 membuat penundaan berulang (U004, U006) | Kekuatan: sadar pola tunda, punya kriteria cek dan fallback. Kelemahan: regulasi saat bosan lemah, rencana lisan belum tertulis. Peluang: ceklis rubrik dan peer-check 5 menit. Ancaman: target turun (60–65%) bisa jadi alasan menunda, mitra review absen. | U006, U023 | Laporan diri; interpretasi mahasiswa |
+| Attitude | Bias perfeksionisme dan respons defensif terhadap durasi 25 menit (U006, U009) | Lebih terbuka pada kerangka kasar dan batas risiko, tidak defensif soal pemanasan singkat | U009, U011, U023 | Laporan diri dan simulasi dialog diri; belum teramati pada tugas nyata |
+| Knowledge | Tahu konsep time-blocking, tetapi belum punya batas "selesai" untuk draft awal (U006) | Paham checkpoint H-3 bukan final dan kriteria review harus objektif (rubrik, satu poin inti per slide, angka dan referensi valid) | U014, U015, U023 | Pemahaman konsep; laporan diri |
+| Skill | Bisa ngebut di H-1, tetapi ritme tidak konsisten saat distraksi (U006) | Menyusun pesan revisi, blok kerja 30 menit, fallback H-2, dan ceklis tertulis dalam skenario hipotetis | U011, U018, U019, U020 | Demonstrasi tertulis pada uji ulang hipotetis; bukan eksekusi nyata |
 
 ## Evaluasi stimulus–respons dan diagnosis profil
 
 | Episode/ID | Estimasi status dan bukti | Stimulus mahasiswa | Respons | Perubahan ASK/SWOT | Adaptasi |
 |---|---|---|---|---|---|
-| U003 / AI003 | Budi skeptis terhadap perubahan (A: takut standar turun, K: belum tahu alasan). | Menghargai kekhawatiran Budi dan menawarkan uji coba skala kecil. | Budi awalnya menolak ("Mengapa harus diubah?"). | Memicu keterbukaan Budi setelah alasan operasional dijelaskan. | Menambahkan penekanan pada tolok ukur dan prosedur pemeriksaan. |
+| Dialog diri 1 (U008, U009) | Dorongan menunda "Nanti aja" (U004); respons campuran, defensif, malas, tetapi juga lega (U009) | "Set timer 25 menit aja sekarang, taruh HP jauh-jauh, isi poin kasar dulu" | "agak defensif dan sedikit malas, tapi juga ada rasa lega karena nggak dihakimi" | A: defensif terhadap durasi kaku; K: keyakinan "25 menit nanggung" diperiksa (U010) | Pesan direvisi menjadi fokus kerangka kasar (U011) |
+| Dialog diri 2 (U010, U011) | Bukti dua sisi: pemanasan singkat kadang hanya memindahkan teks, tetapi sering memancing kerangka yang meringankan sesi berikutnya (U010) | "pindahkan aja dulu poin-poin kasar ke slide biar kerangkanya kelihatan—nggak perlu dipaksa langsung jadi argumen matang" | Revisi dengan alasan menurunkan respons defensif (U011) | A: lebih terbuka; K: bukti dari pengalaman sendiri | Ekspektasi disesuaikan dengan bukti |
+| Budi 1 (U012, AI013) | Budi skeptis terhadap "kerangka dulu" dan takut standar turun | "Jadi gue nyoba ubah polanya biar kerangkanya udah aman duluan." | "Kalau belum matang sudah dikumpulkan, nanti malah standar kerjanya turun." | Hambatan A dan K Budi muncul | Mahasiswa menjelaskan fungsi checkpoint (U013) |
+| Budi 2 (U013, AI014) | Budi menerima checkpoint, ragu pada tolok ukur review | "kerangka itu cuma checkpoint di H-3... nggak ada jaminan 100% sempurna di awal" | "itu lebih masuk akal buat saya... saya lebih percaya itu daripada janji muluk" | A membaik; K belum selesai (tolok ukur) | Mahasiswa memberi patokan terukur (U014) |
+| Budi 3 dan 4 (U014, U015, AI015, AI016) | Budi menanyakan rencana cadangan dan orang kedua | Patokan rubrik, satu poin inti, angka valid; appendix dan peer-check 5 menit | "jawaban yang konkret... saya bisa terima ini untuk dicoba sekali dulu"; meminta patokan dan jadwal ditulis | S membaik secara bersyarat | Mahasiswa menyadari perlunya artefak tertulis (U016) |
+
+**Dugaan mahasiswa sebelum pengungkapan (U017):** Budi skeptis tetapi terbuka pada bukti (A), paham risiko tetapi belum punya cara mengubah review menjadi kriteria terukur (K), dan butuh patokan tertulis, rencana cadangan, peer-check singkat, dan jadwal terdokumentasi (S). Dugaan ini tidak diubah setelah pengungkapan. Setelah profil ditampilkan (AI021), mahasiswa menyatakan A, K, dan S cocok, tetapi preferensi prosedural dan detail (ISTJ) dan kepedulian Budi pada kejelasan prosedur dan komitmen tertulis belum terbaca di awal (U021). Segmen Budi adalah pembanding, bukan bukti perubahan diri mahasiswa.
 
 ## Pengaruh pesan personal dan kualitas relasi
 
+Kategori di bawah adalah **estimasi simulator (AI)** berdasarkan kutipan, bukan skala psikometri.
+
 | Episode/ID | Pesan personal/kepedulian | Respons yang teramati | Rasa aman, kepercayaan, keterbukaan | Dampak ASK/SWOT dan batas inferensi |
 |---|---|---|---|---|
-| U003 | Menghargai standar kerja Budi dan tidak memaksakan perubahan radikal. | Budi melunak dan menerima uji coba bersyarat tolok ukur. | Rendah $\rightarrow$ Sedang/Tinggi (dibuktikan dengan persetujuan uji coba). | Membuktikan bahwa kepedulian terhadap standar rekan kerja membangun kepercayaan fungsional. |
+| U012 | Mengakui bahwa cara lama "jalan" sebelum mengusulkan perubahan | "begadang terus hasilnya nggak maksimal itu memang nggak enak" | Rendah → Rendah-sedang (menerima sebagian, tetap ragu) | Pengakuan membuka diskusi, belum mengatasi hambatan K dan S |
+| U013 | Kejujuran tentang risiko dan tidak berjanji sempurna | "terima kasih sudah jujur... saya lebih percaya itu daripada janji muluk" | Sedang (kepercayaan naik; bukti: ia berterima kasih dan bertanya lanjut) | A membaik; persetujuan belum otomatis, Budi masih menanyakan tolok ukur |
+| U014–U015 | Patokan terukur, langkah cadangan, orang kedua dengan batas waktu 5 menit | "jawaban yang konkret... bisa terima ini untuk dicoba sekali dulu" | Sedang (bersyarat); persetujuan dibatasi uji coba sekali | S membaik secara bersyarat; Budi meminta komitmen ditulis, sehingga kepedulian ditunjukkan lewat kejelasan prosedur |
+
+Refleksi mahasiswa (U022): pesan yang membantu adalah penjelasan bahwa checkpoint H-3 bukan untuk dikumpulkan dan pengakuan tanpa jaminan 100%, serta patokan terverifikasi dan langkah cadangan. Pesan yang menghambat adalah rencana yang hanya disampaikan lisan tanpa artefak tertulis. Batas inferensi: ini simulasi teks dengan tokoh fiktif, sehingga respons Budi tidak membuktikan hasil dengan orang nyata.
 
 ## Uji ulang dan pembelajaran
-Pada uji ulang (U005), mahasiswa merespons potensi kendala penumpukan tugas dengan tindakan konkret berupa pemecahan sub-tugas dan evaluasi harian, bukan sekadar niat verbal. Hal ini menunjukkan peningkatan kesiapan operasional (*Skill*).
+
+Uji ulang dilakukan dalam tiga giliran hipotetis, diberi label hipotetis sejak awal (AI018–AI020):
+
+- **Stimulus 1 (H-3, draft 40%, bosan, notifikasi):** respons mahasiswa berupa blok kerja 30 menit dengan langkah per menit, dan target checkpoint diturunkan menjadi 60–65% (U018).
+- **Stimulus 2 (alasan, indikator, risiko):** mahasiswa menyebut risiko "asal 60% lalu beres" dan menjaganya dengan jam review H-2 yang dikunci di jadwal tertulis serta penurunan target sebagai revisi satu kali yang dicatat (U019).
+- **Stimulus 3 (H-2, peer-check tidak tersedia, satu slide kunci tidak lolos patokan):** verifikasi 15 menit, pindah ke appendix atau potong klaim bila tidak terverifikasi, self-scan ceklis, dan kirim ke satu teman lain. Patokan "angka dan referensi valid" tetap mutlak (U020).
+
+**Perbandingan dengan respons awal:** pada dialog diri 1, perintah durasi kaku memicu defensif (U009). Pada uji ulang, mahasiswa memakai langkah yang menyesuaikan energi dan memuat batas yang tertulis. Indikator perbaikan: respons berupa langkah dan keputusan, bukan sekadar niat; standar bukti dipertahankan. **Keterbatasan:** semuanya berupa teks hipotetis. Retensi status tokoh simulasi tidak sama dengan demonstrasi keterampilan mahasiswa. Transfer ke tugas nyata belum teramati.
 
 ## Penilaian enam dimensi
 
 | Dimensi | Skor 1–4/BT | ID dan kutipan bukti | Alasan |
 |---|---|---|---|
-| Tujuan dan konteks | 3 | U001, U002 | Tujuan manajemen diri dirumuskan jelas dengan konteks akademik nyata. |
-| Persepsi dan validasi profil/status | 3 | U003 | Mampu memvalidasi kekhawatiran Budi terhadap standar kerja. |
-| Pemilihan dan urutan repertoar | 3 | U003, U004 | Menggunakan pendekatan bertahap dan penekanan pada tolok ukur. |
-| Eksekusi jelas, peduli dan konsisten | 3 | U003, U006 | Penyampaian jelas, menghargai otonomi dan kekhawatiran rekan. |
-| Evaluasi dan adaptasi | 3 | U004, U005 | Menyesuaikan pendekatan berdasarkan respons skeptis target. |
-| Refleksi dan lesson learned | 3 | U006 | Merefleksikan pentingnya prosedur operasional yang jelas. |
+| Tujuan dan konteks | 4 | U003, U004, U005: kasus nyata dan kejadian slide yang spesifik; tujuan "draft awal tugas minimal H-3" dengan indikator "selesai minimal 80% di H-3, tanpa begadang di H-1" dan waktu evaluasi 2–3 minggu | Kasus nyata dan konkret, tujuan dan indikator terukur, ada batas waktu evaluasi |
+| Persepsi dan validasi profil/status | 3 | U006: dugaan dipisahkan dari yang diyakini; U017: bacaan A, K, S Budi dengan bukti dan satu revisi; U021: pencocokan dengan profil | Membaca A, K, dan S dengan bukti ucapan Budi dan memisahkan yakin dari dugaan. Belum menangkap preferensi prosedural dan detail di awal. |
+| Pemilihan dan urutan repertoar | 3 | U008 → U010 → U011: pesan ke diri, pemeriksaan keyakinan, revisi; U012–U015: klarifikasi, kejujuran risiko, patokan terukur, cadangan | Urutan logis dari pengakuan ke kriteria ke cadangan. Pada U012 pesan kepada Budi belum disertai artefak tertulis, yang kemudian diminta Budi. |
+| Eksekusi jelas, peduli dan konsisten | 3 | U013: "nggak ada jaminan 100% sempurna di awal"; U014: patokan "alurnya nyambung sama rubrik tugas, tiap slide punya satu poin inti, dan angkanya/referensinya valid" | Pesan jelas, jujur, menghormati kekhawatiran Budi tentang standar, dan konsisten dengan batas yang dinyatakan. Janji tertulis belum disertakan sejak awal. |
+| Evaluasi dan adaptasi | 4 | U011: revisi pesan dengan alasan; U013 dan U014: menyesuaikan jawaban pada pertanyaan Budi; U018–U020: menyesuaikan target tanpa menurunkan standar "angka dan referensi valid" | Mengubah pendekatan berdasarkan respons dan bukti, serta menjaga standar saat kendala baru muncul |
+| Refleksi dan lesson learned | 3 | U016: kebiasaan menyampaikan rencana lisan tanpa dokumen yang bisa dicek; U021–U025 | Refleksi spesifik dan berbasis momen percakapan, memisahkan sudah dilaksanakan dari rencana. Pengaruh preferensi dan budaya cukup umum, dan eksekusi nyata belum ada. |
 
-**Nilai Sesi 1:** $18 / 24 \times 100 = 75.00$ (Usulan AI, memerlukan moderasi dosen).
+**Usulan skor AI: (4 + 3 + 3 + 3 + 4 + 3) / 24 × 100 = 83,33.** Ini hanya usulan AI dan memerlukan moderasi dosen. Hasil tujuan (belum tercapai) dilaporkan terpisah dari nilai proses ini.
 
 ## Refleksi dan lesson learned mahasiswa
-- **Dugaan yang dikoreksi:** Awalnya saya mengira perubahan metode kerja bisa langsung diterapkan dengan niat baik saja; ternyata rekan yang menjunjung standar (seperti Budi) memerlukan bukti tolok ukur dan prosedur yang jelas.
-- **Stimulus efektif/tidak efektif:** Menghargai kekhawatiran dan menawarkan uji coba skala kecil sangat efektif menurunkan resistensi.
-- **Pertumbuhan PASK/ASK diri:** Peningkatan nyata pada pemahaman pentingnya struktur waktu dan prosedur pemeriksaan berkala.
-- **Relasi:** Mendengar dan menghargai pandangan rekan kerja sebelum menyusun solusi memperkuat kepercayaan kolektif.
-- **Pelajaran:** Kepemimpinan diri dimulai dari kedisiplinan operasional yang dapat diukur dan dikomunikasikan secara transparan.
+
+Ringkasan di bawah memakai jawaban mahasiswa sendiri (U016, U021–U025) dan telah dikonfirmasi pada U026.
+
+- **Dugaan yang dikoreksi:** Penundaan bukan hanya soal perfeksionisme saat menulis, tetapi juga kurangnya artefak ceklis bersama untuk mengunci komitmen waktu sejak awal (U017). Dugaan awal belum menangkap preferensi prosedural dan kepedulian pada komitmen tertulis (U021).
+- **Stimulus efektif:** Pemecahan waktu dan aturan kecil yang menurunkan gesekan memulai, yaitu pemanasan memindahkan poin kasar, blok 30 menit, dan ceklis rubrik. Pada Budi, yang efektif adalah kejujuran batas risiko, kriteria yang bisa diukur, dan langkah cadangan (U024).
+- **Stimulus kurang efektif:** Perintah durasi kaku tanpa konteks energi dan target awal 80% di H-3. Pada Budi, ajakan perubahan yang lisan dan abstrak tanpa artefak tertulis (U024).
+- **Perubahan ASK diri:** Attitude lebih terbuka pada kerangka kasar dan batas risiko. Knowledge: checkpoint H-3 bukan final dan kriteria review harus objektif. Skill: bisa menyusun pesan revisi, blok 30 menit, fallback H-2, dan ceklis tertulis dalam skenario (U023).
+- **Pengaruh peran dan lingkungan:** Peran sebagai mahasiswa dan kerja kelompok membuat regulasi diri lebih kuat bila diikat ke ceklis yang bisa diperiksa orang lain. Budaya akademik yang menuntut akurasi membuat fallback ke appendix lebih masuk akal daripada mengejar persentase draft (U024). MBTI tidak dilaporkan.
+- **Pelajaran yang diterapkan berikutnya:** Mengikat rencana ke dokumen ceklis yang bisa diverifikasi orang lain sejak awal, bukan hanya diucapkan (U016).
 
 ## Tindak lanjut dan batas bukti
 
 | Langkah | Penanggung jawab | Waktu | Dukungan | Indikator/cara evaluasi | Status rencana/pelaksanaan |
 |---|---|---|---|---|---|
-| Menyusun jadwal *time-boxing* harian | Farrel (18225121) | Minggu 1–2 | Kalender digital & alarm | Selesainya sub-tugas tepat waktu | Rencana aktif |
+| Menyusun dokumen ceklis tertulis (rubrik tugas, patokan checkpoint H-3 60–65%, review dan validasi angka/referensi di H-2, aturan appendix) | Farrel (18225121) | Jumat, 18 Desember 2026 (malam ini) | Catatan tugas, timer 15–30 menit, mode Do Not Disturb | Dokumen ada dan memuat patokan | Rencana |
+| Checkpoint draft 60–65% | Farrel | H-3 dari tenggat tugas presentasi berikutnya | Blok kerja 30 menit, HP di luar jangkauan | Ceklis checkpoint tercatat | Rencana |
+| Review H-2 dan fallback (verifikasi 15 menit atau appendix) | Farrel | H-2 dari tenggat | Satu teman kelompok atau teman sekelas untuk peer-check 5 menit | Setiap slide utama lolos rubrik dan angka/referensi valid; tidak ada begadang H-1 | Rencana |
+
+**Pelaksanaan di sesi ini:** revisi pesan ke diri, simulasi dialog dengan Budi, evaluasi dugaan A-K-S, blok 30 menit, dan aturan fallback H-2 (U025).
+
+**Batas bukti:** transkrip berupa teks, sehingga prosodi dan bahasa tubuh tidak dinilai. Perilaku Budi adalah simulasi chatbot dan tokohnya fiktif. Dalam U025 mahasiswa menyebut Budi sebagai pengingat komitmen. Karena Budi tokoh simulasi, dukungan nyata di laporan ini adalah teman kelompok atau teman sekelas. Perubahan jangka panjang belum dibuktikan, dan tujuan belum diuji pada tugas nyata.
 
 ## Bobot dan nilai akhir UTS
 
 | Komponen | Bobot | Nilai komponen |
 |---|---:|---|
-| Makalah pra-UTS (`paper.qmd`) | 10% | Belum dihitung |
-| Sesi 1 | 18% | 75.00 (Usulan AI) |
+| Makalah pra-UTS (`paper.qmd`) | 10% | Belum dihitung (nilai dosen) |
+| Sesi 1 | 18% | 83,33 (usulan AI, perlu moderasi dosen) |
 | Sesi 2a | 18% | Belum dihitung |
 | Sesi 2b | 18% | Belum dihitung |
 | Sesi 3a | 18% | Belum dihitung |
 | Sesi 3b | 18% | Belum dihitung |
 | **Total** | **100%** | **Belum dihitung** |
 
-**Nilai akhir UTS = Belum dihitung** (menunggu seluruh komponen lengkap dan moderasi dosen).
+**Nilai akhir UTS = 0,10 × M + 0,18 × (S1 + S2a + S2b + S3a + S3b)**, dengan seluruh nilai komponen pada skala 0–100. Nilai sesi hanya dihitung jika keenam skor sah tersedia. BT berarti belum dapat ditetapkan, bukan nol; komponen yang belum tersedia atau belum dapat dinilai tidak dianggap nol dan bobotnya tidak dinormalisasi ulang. Nilai akhir ditulis **Belum dihitung** sampai nilai makalah dan kelima sesi tersedia.
+
+Rata-rata sesi 2a/2b dan 3a/3b boleh ditampilkan sebagai ringkasan Kasus 2 dan 3. Kontribusi Kasus 1 adalah 18%, Kasus 2 adalah 36%, dan Kasus 3 adalah 36%; ringkasan kasus tidak dihitung lagi sebagai komponen tambahan.
+
+Rubrik makalah belum ditetapkan dalam dokumen ini. Semua usulan skor AI memerlukan moderasi dosen.
