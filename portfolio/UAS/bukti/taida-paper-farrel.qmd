@@ -74,8 +74,8 @@ Latihan di K-L01 mendukung langkah ini: kunci dilipat, dan mahasiswa diminta men
 - **Artefak:** K-L01 "Prinsip belajar efektif menggunakan AI", diajukan sebagai Pull Request #23 di repositori `azral1962/kipp-triune-academic-commons`. Isinya sasaran belajar, konsep inti, miskonsepsi, contoh Bayes, dua soal latihan beserta kunci, lima referensi, dan catatan penggunaan AI.
 - **Review silang:** reviewer dari Tim 02 (akun `vescentongit`) menghitung ulang tabel Bayes dan mendapat hasil yang sama (9/108 ≈ 8,3% pada contoh dan 40/135 ≈ 29,6% pada latihan). Ia menyarankan kunci latihan dilipat dengan `<details>` dan mahasiswa diminta menulis jawaban serta alasannya terlebih dahulu. Saran itu saya terapkan pada revisi di branch yang sama.
 - **Revisi sebelum review:** soal latihan kedua saya ganti angkanya agar tidak sama dengan soal pre-test, dan referensi diperiksa ulang satu per satu sampai semuanya bertanda terverifikasi.
-- **Review untuk tim lain:** saya meninjau K-P02 (Tim 12) di PR #28, dengan memeriksa ulang hitungan tabel bobot dan uji sensitivitas serta mencatat sisa penanda `[ISI]` dan `[TODO]` yang perlu dibersihkan. [Farrel: tambahkan tautan komentar review setelah dikirim.]
-- **Tautan bukti:** PR #23 (K-L01) dan PR #28 (review K-P02). [Farrel: tambahkan status terbaru PR #23, misalnya sudah di-merge.]
+- **Review untuk tim lain:** saya meninjau K-P02 (Tim 12) di PR #28, dengan memeriksa ulang hitungan tabel bobot dan uji sensitivitas serta mencatat sisa penanda `[ISI]` dan `[TODO]` yang perlu dibersihkan.
+- **Tautan bukti:** PR #23 (K-L01) dan PR #28 (review K-P02). https://github.com/azral1962/kipp-triune-academic-commons/pull/23 https://github.com/azral1962/kipp-triune-academic-commons/pull/28
 
 ## Batasan
 
