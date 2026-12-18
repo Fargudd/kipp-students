@@ -1,17 +1,19 @@
 ---
 title: "Portfolio UAS — KIPP Triune Academic Commons"
-status: "Belum dimulai"
+status: "Siap dinilai"
 ---
 
 Gunakan indeks ini untuk menghubungkan bukti kontribusi tim dan individual di repositori Triune. Bagian di bawah adalah pengelompokan bukti portfolio, bukan target karya tambahan.
 
-**Tim, anggota/NIM, tema, repo resmi, periode dan status:** [Isi].
+**Tim, anggota/NIM, tema, repo resmi, periode dan status:** Tim 01; anggota: Farrel Garuda Haryono (18225121), Agastya Tristan Dhaniswara (18225093), Banu Agil Triyanto (18225109), Rosianna Maria Aviv Silalahi (18225083), Tirta Wening Putri Harsono (18225095), Athaillah Akmalu Ramadhan (18225105); tema: K-L01 Prinsip belajar efektif menggunakan AI; repo resmi: https://github.com/azral1962/kipp-triune-academic-commons; periode: 3; status: Siap dinilai.
 
 
 - [Penugasan dan Kontribusi](01-penugasan-kontribusi.qmd)
 - [Review, Uji Pengguna, dan Revisi](02-review-dan-uji.qmd)
 - [Showcase dan Hasil](03-showcase.qmd)
 - [Refleksi Individual](04-refleksi-individual.qmd)
+- Kontribusi: PR #23 (K-L01, merged) https://github.com/azral1962/kipp-triune-academic-commons/pull/23
+- Review: PR #28 (K-P02) https://github.com/azral1962/kipp-triune-academic-commons/pull/28
 
 ## Pemeriksaan submisi
 
