@@ -6375,145 +6375,145 @@
   {
     "objectID": "portfolio/UTS/hasil_1_18225121.html",
     "href": "portfolio/UTS/hasil_1_18225121.html",
-    "title": "Laporan UTS KIPP - Sesi 1",
+    "title": "Laporan UTS KIPP 2026 — Versi 2.0",
     "section": "",
-    "text": "Elemen\nKeterangan\n\n\n\n\nNama mahasiswa\nFarrel Garuda Haryono\n\n\nNIM\n18225121\n\n\nKelas\nK29 / S1 Sistem dan Teknologi Informasi (STEI-K ITB)\n\n\nTanggal pelaksanaan\n15 Oktober 2026\n\n\nNomor/judul kasus\nSesi 1: Memimpin diri dan terus belajar\n\n\nTarget\nDiri mahasiswa (Farrel Garuda Haryono); tokoh pembanding Budi (ID: K1-02)\n\n\nVersi bank/paket\nBank 2.0; paket individual 2.0\n\n\nSumber penugasan\nkasus_1_18225121.zip dan PENUGASAN.md\n\n\nModalitas\nTeks (Simulasi interaktif dan refleksi mandiri)\n\n\nKonteks nyata/fiktif\nNyata (pengembangan diri mahasiswa dalam manajemen tugas akademik dan kuliah)\n\n\nKelengkapan transkrip\nLengkap (mencakup dialog identifikasi, perencanaan, simulasi, uji ulang, dan refleksi)\n\n\nNama laporan menurut paket\nhasil_1_18225121.qmd\n\n\nKonfirmasi identitas/ringkasan\nKonfirmasi identitas NIM 18225121 disetujui",
+    "text": "Elemen\nKeterangan\n\n\n\n\nNama mahasiswa\nFarrel Garuda Haryono\n\n\nNIM\n18225121 (data penugasan, bukan verifikasi identitas)\n\n\nKelas dan tanggal\nK-01; 18 Desember 2026\n\n\nNomor/judul kasus\nSesi 1; Kasus 1 — Memimpin diri dan terus belajar\n\n\nNama dan ID target\nDiri mahasiswa; pembanding Budi (K1-02)\n\n\nVersi bank/aturan penugasan\nBank 2.0; paket 2.0; penugasan dalam PENUGASAN.md (kasus_1_18225121.zip)\n\n\nModalitas\nTeks. Jawaban mahasiswa diketik langsung di chat, bukan transkripsi suara.\n\n\nAlat\nClaude (Anthropic) sebagai fasilitator dan pemeran Budi\n\n\nKasus nyata/fiktif\nNyata (kejadian penundaan slide presentasi mata kuliah)\n\n\nKelengkapan transkrip\nLengkap, dari identifikasi (AI001) sampai konfirmasi (U026). Teks pengantar sebelum sesi (pembacaan paket ZIP dan aturan main) tidak disalin sebagai giliran.\n\n\nCatatan versi\nSesi ini dijalankan ulang pada 18 Desember 2026 atas arahan dosen melalui asisten, dan menggantikan versi laporan 15 Oktober 2026 (versi lama tetap ada di riwayat git).",
     "crumbs": [
       "Beranda",
       "Portofolio UTS",
-      "Laporan UTS KIPP - Sesi 1"
+      "Laporan UTS KIPP 2026 — Versi 2.0"
     ]
   },
   {
     "objectID": "portfolio/UTS/hasil_1_18225121.html#kasus-dan-tujuan-tindakan",
     "href": "portfolio/UTS/hasil_1_18225121.html#kasus-dan-tujuan-tindakan",
-    "title": "Laporan UTS KIPP - Sesi 1",
+    "title": "Laporan UTS KIPP 2026 — Versi 2.0",
     "section": "Kasus dan tujuan tindakan",
-    "text": "Kasus dan tujuan tindakan\nKasus 1 berfokus pada kemampuan memimpin diri sendiri (self-leadership) dalam menghadapi hambatan belajar atau pengembangan kemampuan baru di perkuliahan Sistem dan Teknologi Informasi. Target utama adalah diri mahasiswa sendiri (Farrel), sedangkan Budi (K1-02) bertindak sebagai tokoh pembanding yang memiliki kecenderungan resistensi terhadap perubahan metode kerja dan ketergantungan pada prosedur lama.\n\n\n\n\n\n\n\nUnsur\nIsi\n\n\n\n\nTujuan komunikasi/tindakan\nMengatasi hambatan penundaan (procrastination) dan kurangnya struktur waktu dalam pengerjaan tugas pemrograman/proyek, serta membangun kedisiplinan berbasis prosedur operasional yang jelas.\n\n\nKeadaan awal\nMahasiswa sering merasa kewalahan menghadapi beban tugas yang datang bersamaan (tugas pemrograman, laporan ERP, dan kuis) tanpa jadwal prioritas yang terstruktur.\n\n\nIndikator keberhasilan\nTerbentuknya jadwal harian terstruktur, berkurangnya waktu penundaan tugas, serta kemampuan menjelaskan alasan perubahan metode kepada rekan/pembanding.\n\n\nBatas dan pilihan target\nTidak memaksakan perubahan drastis sekaligus; bertahap melalui pemecahan sub-tugas (micro-tasking).\n\n\nTenggat\n1 minggu ke depan (evaluasi berkala).",
+    "text": "Kasus dan tujuan tindakan\nBrief kasus: “Pilih satu kemampuan yang ingin Anda kembangkan agar lebih berguna dalam kuliah, kerja atau kehidupan. Kita akan memeriksa cara Anda memimpin diri ketika menghadapi hambatan belajar.”\nKonteks (U003, U004): Mahasiswa memilih kemampuan manajemen waktu dan konsistensi belajar mandiri, khususnya membagi proyek besar menjadi target mingguan dan menyelesaikannya tanpa menunda. Kejadian pemicunya nyata: slide presentasi mata kuliah yang sudah dicicil lalu ditunda karena terasa belum “sempurna” dan ada distraksi, sehingga baru dikerjakan H-1 malam sampai begadang dan hasilnya kurang maksimal.\nTujuan dan indikator (U005): Menyelesaikan draft awal tugas minimal H-3 sebelum tenggat dan meninjau ulang di H-2, agar tidak kejar tayang atau begadang. Indikator: slide minimal 80% selesai di H-3, tanpa begadang di H-1, dan merasa cukup siap saat presentasi. Evaluasi setelah dua tugas atau presentasi berikutnya (sekitar 2–3 minggu).",
     "crumbs": [
       "Beranda",
       "Portofolio UTS",
-      "Laporan UTS KIPP - Sesi 1"
+      "Laporan UTS KIPP 2026 — Versi 2.0"
     ]
   },
   {
     "objectID": "portfolio/UTS/hasil_1_18225121.html#profil-awal-komunikator",
     "href": "portfolio/UTS/hasil_1_18225121.html#profil-awal-komunikator",
-    "title": "Laporan UTS KIPP - Sesi 1",
+    "title": "Laporan UTS KIPP 2026 — Versi 2.0",
     "section": "Profil awal komunikator",
-    "text": "Profil awal komunikator\n\n\n\n\n\n\n\n\n\nUnsur\nLaporan/dugaan awal\nBukti/ID\nKepastian dan batas\n\n\n\n\nPersepsi/SWOT subjektif\nKekuatan: motivasi tinggi memahami AI dan Sistem Informasi. Kelemahan: manajemen waktu dan distraksi tugas paralel. Peluang: pemanfaatan tools manajemen tugas. Ancaman: kelelahan mental (burnout).\nLaporan diri mahasiswa\nLaporan mandiri (subjektif)\n\n\nAttitude\nMenghargai efisiensi tetapi sering merasa cemas saat tenggat berdekatan.\nU001\nBerdasarkan refleksi awal\n\n\nKnowledge\nMemahami konsep dasar manajemen waktu tetapi kurang konsisten dalam eksekusi operasional.\nU001\nBerdasarkan evaluasi mandiri\n\n\nSkill\nMampu menyusun kode dan laporan, namun lemah dalam penjadwalan jangka menengah.\nU003\nBerdasarkan kebiasaan pengerjaan tugas\n\n\nPreferensi/MBTI jika dilaporkan\nINTJ (berdasarkan preferensi analitis dan kemandirian terstruktur).\nLaporan diri\nLaporan diri / bukan diagnosis klinis\n\n\nPeran, karakter, kultur/ko-kultur\nMahasiswa STEI-K ITB dengan budaya akademik berbasis teknik dan keteknikan sistem.\nIdentitas akademik\nFakta institusional",
+    "text": "Profil awal komunikator\n\n\n\n\n\n\n\n\n\nUnsur\nLaporan/dugaan awal\nBukti\nTingkat kepastian\n\n\n\n\nSWOT subjektif\nKekuatan/peluang: sadar pola tunda dan sudah pernah memakai pemanasan singkat (U004, U006, U010). Kelemahan/ancaman: regulasi diri saat bosan atau idle diduga lemah (U006).\nU004, U006, U010\nSementara; laporan diri\n\n\nAttitude\nYakin: bias perfeksionisme (“draft harus sempurna dulu”). Dugaan: standar sempurna dipakai sebagai tameng rasa takut dinilai kurang.\nU006\nYakin dan dugaan dipisahkan oleh mahasiswa; sementara\n\n\nKnowledge\nYakin: tahu konsep time-blocking dan mencicil, tetapi belum punya batas “selesai” yang jelas untuk draft awal. Dugaan: belum terbiasa memecah slide menjadi milestone kecil sejak hari pertama.\nU006\nSementara\n\n\nSkill\nYakin: bisa memulai dan ngebut di H-1, tetapi belum konsisten menjaga ritme saat ada distraksi. Dugaan: self-regulation saat bosan masih lemah.\nU004, U006\nSementara\n\n\nPreferensi/MBTI jika dilaporkan\nTidak dilaporkan.\nU024\nTidak ada data; tidak didiagnosis\n\n\nKarakter, peran, kultur/ko-kultur\nMahasiswa dalam kerja kelompok dan budaya akademik yang menuntut akurasi dan ketepatan waktu.\nU024\nLaporan diri; sementara",
     "crumbs": [
       "Beranda",
       "Portofolio UTS",
-      "Laporan UTS KIPP - Sesi 1"
+      "Laporan UTS KIPP 2026 — Versi 2.0"
     ]
   },
   {
     "objectID": "portfolio/UTS/hasil_1_18225121.html#dugaan-awal-profil-target-dan-rencana",
     "href": "portfolio/UTS/hasil_1_18225121.html#dugaan-awal-profil-target-dan-rencana",
-    "title": "Laporan UTS KIPP - Sesi 1",
+    "title": "Laporan UTS KIPP 2026 — Versi 2.0",
     "section": "Dugaan awal profil target dan rencana",
-    "text": "Dugaan awal profil target dan rencana\n\n\n\n\n\n\n\n\n\n\nTAIDA\nStatus awal/target\nEdukasi A/K/S\nRepertoar yang direncanakan\nBukti yang diharapkan\n\n\n\n\nTarget\nMemahami hambatan diri dan menyusun metode kerja yang lebih terstruktur.\nA: Membuka diri terhadap evaluasi; K: Mempelajari teknik time-boxing; S: Latihan konsistensi harian.\nPertanyaan reflektif, pembuatan jadwal tertulis, simulasi dialog dengan pembanding Budi.\nCatatan jurnal harian dan perbandingan respons sebelum/sesudah perbaikan.\n\n\nAttention\nBelum fokus pada prioritas utama akibat banyaknya distraksi tugas kecil.\nA: Menyadarkan pentingnya fokus tunggal.\nMenyajikan fakta beban tugas secara terbuka.\nPengakuan adanya masalah pengelolaan waktu.\n\n\nInterest\nMulai tertarik memperbaiki alur kerja setelah melihat ketidakefisienan cara lama.\nK: Menjelaskan perbandingan cara manual vs terstruktur.\nMemberikan analogi dan contoh nyata pembagian waktu.\nPemahaman terhadap keuntungan metode baru.\n\n\nDesire\nMenunjukkan keinginan kuat menghindari penundaan tugas.\nA: Membangun komitmen personal.\nMenyusun kontrak waktu pengerjaan tugas harian.\nKomitmen tertulis pada jadwal.\n\n\nAction\nMenjalankan uji coba metode time-boxing selama 3 hari berturut-turut.\nS: Eksekusi langkah kecil.\nPenjadwalan blok waktu spesifik di kalender digital.\nLaporan penyelesaian sub-tugas tepat waktu.",
+    "text": "Dugaan awal profil target dan rencana\nDugaan mahasiswa tentang dirinya (U006) dan rencana awalnya (U007) dicatat sebelum pengungkapan profil Budi dan tidak diubah sesudahnya. Kolom di bawah merangkum rencana mahasiswa ke dalam kerangka TAIDA (interpretasi AI atas U005–U007). Fakta, dugaan, dan pertanyaan validasi dipisahkan: fakta adalah kejadian slide (U004), dugaan adalah isi U006, dan pertanyaan validasi diuji lewat dialog diri dan segmen pembanding.\n\n\n\n\n\n\n\n\n\n\nTAIDA\nStatus awal/target\nEdukasi A/K/S\nRepertoar yang direncanakan\nBukti yang diharapkan\n\n\n\n\nTarget\nDraft ≥80% di H-3, tinjau ulang di H-2, tanpa begadang H-1 (U005)\nA: lepas dari standar “sempurna dulu”; K: batas selesai draft awal; S: ritme kerja\nOutline kasar maksimal 30 menit di hari pertama (U007)\nPersentase draft di H-3; tidak begadang\n\n\nAttention\nDorongan “Nanti aja, masih ada waktu” muncul saat mulai (U004)\nA: sadar pola tunda\nPesan ke diri sendiri saat dorongan muncul (U008)\nMulai bekerja pada sesi pertama\n\n\nInterest\nPengalaman begadang dan hasil kurang maksimal minggu lalu (U004)\nK: bukti dari pengalaman sendiri\nMengingat bukti kejadian slide dalam pesan ke diri\nRespons terhadap pesan: defensif berkurang\n\n\nDesire\nIngin tidak lagi kejar tayang (U005)\nA: komitmen terhadap target H-3\nTarget dan indikator tertulis\nIndikator di U005 terpenuhi\n\n\nAction\nTimer 25 menit, HP di luar jangkauan, draft isi utama di H-3, baca ulang di H-2 (U007)\nS: eksekusi langkah kecil\nBlok kerja bertimer; review H-2\nCeklis tahap terpenuhi pada tugas nyata (belum teramati)",
     "crumbs": [
       "Beranda",
       "Portofolio UTS",
-      "Laporan UTS KIPP - Sesi 1"
+      "Laporan UTS KIPP 2026 — Versi 2.0"
     ]
   },
   {
     "objectID": "portfolio/UTS/hasil_1_18225121.html#hasil-tujuan-dan-perubahan-swotask",
     "href": "portfolio/UTS/hasil_1_18225121.html#hasil-tujuan-dan-perubahan-swotask",
-    "title": "Laporan UTS KIPP - Sesi 1",
+    "title": "Laporan UTS KIPP 2026 — Versi 2.0",
     "section": "Hasil tujuan dan perubahan SWOT/ASK",
-    "text": "Hasil tujuan dan perubahan SWOT/ASK\n\n\n\n\n\n\n\n\n\n\nUnsur\nAwal\nAkhir\nBukti giliran\nJenis bukti dan batas\n\n\n\n\nKesimpulan SWOT\nKewalahan oleh tugas paralel, ragu memulai.\nMemiliki metode pemecahan tugas (micro-tasking) dan prosedur terstruktur.\nU002, U004\nLaporan diri dan simulasi dialog\n\n\nAttitude\nCemas dan defensif terhadap tenggat.\nLebih tenang, menghargai prosedur, dan terbuka pada evaluasi bertahap.\nU003, U006\nObservasi respons dialog\n\n\nKnowledge\nMengetahui manajemen waktu secara teoretis.\nMemahami pentingnya tolok ukur operasional dan pembagian sub-tugas.\nU004\nPemahaman konsep terapan\n\n\nSkill\nLemah dalam konsistensi harian.\nMenunjukkan rencana eksekusi time-boxing dan evaluasi sore hari.\nU005\nDemonstrasi uji ulang",
+    "text": "Hasil tujuan dan perubahan SWOT/ASK\nTujuan: belum tercapai (penilaian mahasiswa, U023). Yang sudah terjadi di sesi ini adalah pesan ke diri yang direvisi, simulasi dialog dengan Budi, evaluasi dugaan, skenario 30 menit, dan aturan cadangan H-2. Target draft ≥80% di H-3 tanpa begadang di H-1 belum dijalankan pada tugas nyata. Itu masih komitmen dan rencana (U025). Mahasiswa menetapkan evaluasi setelah dua tugas berikutnya (sekitar 2–3 minggu).\n\n\n\n\n\n\n\n\n\n\nUnsur\nAwal\nAkhir\nBukti giliran\nJenis bukti dan batas\n\n\n\n\nKesimpulan SWOT\nSadar pola tunda, tetapi perfeksionisme dan ritme H-1 membuat penundaan berulang (U004, U006)\nKekuatan: sadar pola tunda, punya kriteria cek dan fallback. Kelemahan: regulasi saat bosan lemah, rencana lisan belum tertulis. Peluang: ceklis rubrik dan peer-check 5 menit. Ancaman: target turun (60–65%) bisa jadi alasan menunda, mitra review absen.\nU006, U023\nLaporan diri; interpretasi mahasiswa\n\n\nAttitude\nBias perfeksionisme dan respons defensif terhadap durasi 25 menit (U006, U009)\nLebih terbuka pada kerangka kasar dan batas risiko, tidak defensif soal pemanasan singkat\nU009, U011, U023\nLaporan diri dan simulasi dialog diri; belum teramati pada tugas nyata\n\n\nKnowledge\nTahu konsep time-blocking, tetapi belum punya batas “selesai” untuk draft awal (U006)\nPaham checkpoint H-3 bukan final dan kriteria review harus objektif (rubrik, satu poin inti per slide, angka dan referensi valid)\nU014, U015, U023\nPemahaman konsep; laporan diri\n\n\nSkill\nBisa ngebut di H-1, tetapi ritme tidak konsisten saat distraksi (U006)\nMenyusun pesan revisi, blok kerja 30 menit, fallback H-2, dan ceklis tertulis dalam skenario hipotetis\nU011, U018, U019, U020\nDemonstrasi tertulis pada uji ulang hipotetis; bukan eksekusi nyata",
     "crumbs": [
       "Beranda",
       "Portofolio UTS",
-      "Laporan UTS KIPP - Sesi 1"
+      "Laporan UTS KIPP 2026 — Versi 2.0"
     ]
   },
   {
     "objectID": "portfolio/UTS/hasil_1_18225121.html#evaluasi-stimulusrespons-dan-diagnosis-profil",
     "href": "portfolio/UTS/hasil_1_18225121.html#evaluasi-stimulusrespons-dan-diagnosis-profil",
-    "title": "Laporan UTS KIPP - Sesi 1",
+    "title": "Laporan UTS KIPP 2026 — Versi 2.0",
     "section": "Evaluasi stimulus–respons dan diagnosis profil",
-    "text": "Evaluasi stimulus–respons dan diagnosis profil\n\n\n\n\n\n\n\n\n\n\n\nEpisode/ID\nEstimasi status dan bukti\nStimulus mahasiswa\nRespons\nPerubahan ASK/SWOT\nAdaptasi\n\n\n\n\nU003 / AI003\nBudi skeptis terhadap perubahan (A: takut standar turun, K: belum tahu alasan).\nMenghargai kekhawatiran Budi dan menawarkan uji coba skala kecil.\nBudi awalnya menolak (“Mengapa harus diubah?”).\nMemicu keterbukaan Budi setelah alasan operasional dijelaskan.\nMenambahkan penekanan pada tolok ukur dan prosedur pemeriksaan.",
+    "text": "Evaluasi stimulus–respons dan diagnosis profil\n\n\n\n\n\n\n\n\n\n\n\nEpisode/ID\nEstimasi status dan bukti\nStimulus mahasiswa\nRespons\nPerubahan ASK/SWOT\nAdaptasi\n\n\n\n\nDialog diri 1 (U008, U009)\nDorongan menunda “Nanti aja” (U004); respons campuran, defensif, malas, tetapi juga lega (U009)\n“Set timer 25 menit aja sekarang, taruh HP jauh-jauh, isi poin kasar dulu”\n“agak defensif dan sedikit malas, tapi juga ada rasa lega karena nggak dihakimi”\nA: defensif terhadap durasi kaku; K: keyakinan “25 menit nanggung” diperiksa (U010)\nPesan direvisi menjadi fokus kerangka kasar (U011)\n\n\nDialog diri 2 (U010, U011)\nBukti dua sisi: pemanasan singkat kadang hanya memindahkan teks, tetapi sering memancing kerangka yang meringankan sesi berikutnya (U010)\n“pindahkan aja dulu poin-poin kasar ke slide biar kerangkanya kelihatan—nggak perlu dipaksa langsung jadi argumen matang”\nRevisi dengan alasan menurunkan respons defensif (U011)\nA: lebih terbuka; K: bukti dari pengalaman sendiri\nEkspektasi disesuaikan dengan bukti\n\n\nBudi 1 (U012, AI013)\nBudi skeptis terhadap “kerangka dulu” dan takut standar turun\n“Jadi gue nyoba ubah polanya biar kerangkanya udah aman duluan.”\n“Kalau belum matang sudah dikumpulkan, nanti malah standar kerjanya turun.”\nHambatan A dan K Budi muncul\nMahasiswa menjelaskan fungsi checkpoint (U013)\n\n\nBudi 2 (U013, AI014)\nBudi menerima checkpoint, ragu pada tolok ukur review\n“kerangka itu cuma checkpoint di H-3… nggak ada jaminan 100% sempurna di awal”\n“itu lebih masuk akal buat saya… saya lebih percaya itu daripada janji muluk”\nA membaik; K belum selesai (tolok ukur)\nMahasiswa memberi patokan terukur (U014)\n\n\nBudi 3 dan 4 (U014, U015, AI015, AI016)\nBudi menanyakan rencana cadangan dan orang kedua\nPatokan rubrik, satu poin inti, angka valid; appendix dan peer-check 5 menit\n“jawaban yang konkret… saya bisa terima ini untuk dicoba sekali dulu”; meminta patokan dan jadwal ditulis\nS membaik secara bersyarat\nMahasiswa menyadari perlunya artefak tertulis (U016)\n\n\n\nDugaan mahasiswa sebelum pengungkapan (U017): Budi skeptis tetapi terbuka pada bukti (A), paham risiko tetapi belum punya cara mengubah review menjadi kriteria terukur (K), dan butuh patokan tertulis, rencana cadangan, peer-check singkat, dan jadwal terdokumentasi (S). Dugaan ini tidak diubah setelah pengungkapan. Setelah profil ditampilkan (AI021), mahasiswa menyatakan A, K, dan S cocok, tetapi preferensi prosedural dan detail (ISTJ) dan kepedulian Budi pada kejelasan prosedur dan komitmen tertulis belum terbaca di awal (U021). Segmen Budi adalah pembanding, bukan bukti perubahan diri mahasiswa.",
     "crumbs": [
       "Beranda",
       "Portofolio UTS",
-      "Laporan UTS KIPP - Sesi 1"
+      "Laporan UTS KIPP 2026 — Versi 2.0"
     ]
   },
   {
     "objectID": "portfolio/UTS/hasil_1_18225121.html#pengaruh-pesan-personal-dan-kualitas-relasi",
     "href": "portfolio/UTS/hasil_1_18225121.html#pengaruh-pesan-personal-dan-kualitas-relasi",
-    "title": "Laporan UTS KIPP - Sesi 1",
+    "title": "Laporan UTS KIPP 2026 — Versi 2.0",
     "section": "Pengaruh pesan personal dan kualitas relasi",
-    "text": "Pengaruh pesan personal dan kualitas relasi\n\n\n\n\n\n\n\n\n\n\nEpisode/ID\nPesan personal/kepedulian\nRespons yang teramati\nRasa aman, kepercayaan, keterbukaan\nDampak ASK/SWOT dan batas inferensi\n\n\n\n\nU003\nMenghargai standar kerja Budi dan tidak memaksakan perubahan radikal.\nBudi melunak dan menerima uji coba bersyarat tolok ukur.\nRendah \\(\\rightarrow\\) Sedang/Tinggi (dibuktikan dengan persetujuan uji coba).\nMembuktikan bahwa kepedulian terhadap standar rekan kerja membangun kepercayaan fungsional.",
+    "text": "Pengaruh pesan personal dan kualitas relasi\nKategori di bawah adalah estimasi simulator (AI) berdasarkan kutipan, bukan skala psikometri.\n\n\n\n\n\n\n\n\n\n\nEpisode/ID\nPesan personal/kepedulian\nRespons yang teramati\nRasa aman, kepercayaan, keterbukaan\nDampak ASK/SWOT dan batas inferensi\n\n\n\n\nU012\nMengakui bahwa cara lama “jalan” sebelum mengusulkan perubahan\n“begadang terus hasilnya nggak maksimal itu memang nggak enak”\nRendah → Rendah-sedang (menerima sebagian, tetap ragu)\nPengakuan membuka diskusi, belum mengatasi hambatan K dan S\n\n\nU013\nKejujuran tentang risiko dan tidak berjanji sempurna\n“terima kasih sudah jujur… saya lebih percaya itu daripada janji muluk”\nSedang (kepercayaan naik; bukti: ia berterima kasih dan bertanya lanjut)\nA membaik; persetujuan belum otomatis, Budi masih menanyakan tolok ukur\n\n\nU014–U015\nPatokan terukur, langkah cadangan, orang kedua dengan batas waktu 5 menit\n“jawaban yang konkret… bisa terima ini untuk dicoba sekali dulu”\nSedang (bersyarat); persetujuan dibatasi uji coba sekali\nS membaik secara bersyarat; Budi meminta komitmen ditulis, sehingga kepedulian ditunjukkan lewat kejelasan prosedur\n\n\n\nRefleksi mahasiswa (U022): pesan yang membantu adalah penjelasan bahwa checkpoint H-3 bukan untuk dikumpulkan dan pengakuan tanpa jaminan 100%, serta patokan terverifikasi dan langkah cadangan. Pesan yang menghambat adalah rencana yang hanya disampaikan lisan tanpa artefak tertulis. Batas inferensi: ini simulasi teks dengan tokoh fiktif, sehingga respons Budi tidak membuktikan hasil dengan orang nyata.",
     "crumbs": [
       "Beranda",
       "Portofolio UTS",
-      "Laporan UTS KIPP - Sesi 1"
+      "Laporan UTS KIPP 2026 — Versi 2.0"
     ]
   },
   {
     "objectID": "portfolio/UTS/hasil_1_18225121.html#uji-ulang-dan-pembelajaran",
     "href": "portfolio/UTS/hasil_1_18225121.html#uji-ulang-dan-pembelajaran",
-    "title": "Laporan UTS KIPP - Sesi 1",
+    "title": "Laporan UTS KIPP 2026 — Versi 2.0",
     "section": "Uji ulang dan pembelajaran",
-    "text": "Uji ulang dan pembelajaran\nPada uji ulang (U005), mahasiswa merespons potensi kendala penumpukan tugas dengan tindakan konkret berupa pemecahan sub-tugas dan evaluasi harian, bukan sekadar niat verbal. Hal ini menunjukkan peningkatan kesiapan operasional (Skill).",
+    "text": "Uji ulang dan pembelajaran\nUji ulang dilakukan dalam tiga giliran hipotetis, diberi label hipotetis sejak awal (AI018–AI020):\n\nStimulus 1 (H-3, draft 40%, bosan, notifikasi): respons mahasiswa berupa blok kerja 30 menit dengan langkah per menit, dan target checkpoint diturunkan menjadi 60–65% (U018).\nStimulus 2 (alasan, indikator, risiko): mahasiswa menyebut risiko “asal 60% lalu beres” dan menjaganya dengan jam review H-2 yang dikunci di jadwal tertulis serta penurunan target sebagai revisi satu kali yang dicatat (U019).\nStimulus 3 (H-2, peer-check tidak tersedia, satu slide kunci tidak lolos patokan): verifikasi 15 menit, pindah ke appendix atau potong klaim bila tidak terverifikasi, self-scan ceklis, dan kirim ke satu teman lain. Patokan “angka dan referensi valid” tetap mutlak (U020).\n\nPerbandingan dengan respons awal: pada dialog diri 1, perintah durasi kaku memicu defensif (U009). Pada uji ulang, mahasiswa memakai langkah yang menyesuaikan energi dan memuat batas yang tertulis. Indikator perbaikan: respons berupa langkah dan keputusan, bukan sekadar niat; standar bukti dipertahankan. Keterbatasan: semuanya berupa teks hipotetis. Retensi status tokoh simulasi tidak sama dengan demonstrasi keterampilan mahasiswa. Transfer ke tugas nyata belum teramati.",
     "crumbs": [
       "Beranda",
       "Portofolio UTS",
-      "Laporan UTS KIPP - Sesi 1"
+      "Laporan UTS KIPP 2026 — Versi 2.0"
     ]
   },
   {
     "objectID": "portfolio/UTS/hasil_1_18225121.html#penilaian-enam-dimensi",
     "href": "portfolio/UTS/hasil_1_18225121.html#penilaian-enam-dimensi",
-    "title": "Laporan UTS KIPP - Sesi 1",
+    "title": "Laporan UTS KIPP 2026 — Versi 2.0",
     "section": "Penilaian enam dimensi",
-    "text": "Penilaian enam dimensi\n\n\n\n\n\n\n\n\n\nDimensi\nSkor 1–4/BT\nID dan kutipan bukti\nAlasan\n\n\n\n\nTujuan dan konteks\n3\nU001, U002\nTujuan manajemen diri dirumuskan jelas dengan konteks akademik nyata.\n\n\nPersepsi dan validasi profil/status\n3\nU003\nMampu memvalidasi kekhawatiran Budi terhadap standar kerja.\n\n\nPemilihan dan urutan repertoar\n3\nU003, U004\nMenggunakan pendekatan bertahap dan penekanan pada tolok ukur.\n\n\nEksekusi jelas, peduli dan konsisten\n3\nU003, U006\nPenyampaian jelas, menghargai otonomi dan kekhawatiran rekan.\n\n\nEvaluasi dan adaptasi\n3\nU004, U005\nMenyesuaikan pendekatan berdasarkan respons skeptis target.\n\n\nRefleksi dan lesson learned\n3\nU006\nMerefleksikan pentingnya prosedur operasional yang jelas.\n\n\n\nNilai Sesi 1: \\(18 / 24 \\times 100 = 75.00\\) (Usulan AI, memerlukan moderasi dosen).",
+    "text": "Penilaian enam dimensi\n\n\n\n\n\n\n\n\n\nDimensi\nSkor 1–4/BT\nID dan kutipan bukti\nAlasan\n\n\n\n\nTujuan dan konteks\n4\nU003, U004, U005: kasus nyata dan kejadian slide yang spesifik; tujuan “draft awal tugas minimal H-3” dengan indikator “selesai minimal 80% di H-3, tanpa begadang di H-1” dan waktu evaluasi 2–3 minggu\nKasus nyata dan konkret, tujuan dan indikator terukur, ada batas waktu evaluasi\n\n\nPersepsi dan validasi profil/status\n3\nU006: dugaan dipisahkan dari yang diyakini; U017: bacaan A, K, S Budi dengan bukti dan satu revisi; U021: pencocokan dengan profil\nMembaca A, K, dan S dengan bukti ucapan Budi dan memisahkan yakin dari dugaan. Belum menangkap preferensi prosedural dan detail di awal.\n\n\nPemilihan dan urutan repertoar\n3\nU008 → U010 → U011: pesan ke diri, pemeriksaan keyakinan, revisi; U012–U015: klarifikasi, kejujuran risiko, patokan terukur, cadangan\nUrutan logis dari pengakuan ke kriteria ke cadangan. Pada U012 pesan kepada Budi belum disertai artefak tertulis, yang kemudian diminta Budi.\n\n\nEksekusi jelas, peduli dan konsisten\n3\nU013: “nggak ada jaminan 100% sempurna di awal”; U014: patokan “alurnya nyambung sama rubrik tugas, tiap slide punya satu poin inti, dan angkanya/referensinya valid”\nPesan jelas, jujur, menghormati kekhawatiran Budi tentang standar, dan konsisten dengan batas yang dinyatakan. Janji tertulis belum disertakan sejak awal.\n\n\nEvaluasi dan adaptasi\n4\nU011: revisi pesan dengan alasan; U013 dan U014: menyesuaikan jawaban pada pertanyaan Budi; U018–U020: menyesuaikan target tanpa menurunkan standar “angka dan referensi valid”\nMengubah pendekatan berdasarkan respons dan bukti, serta menjaga standar saat kendala baru muncul\n\n\nRefleksi dan lesson learned\n3\nU016: kebiasaan menyampaikan rencana lisan tanpa dokumen yang bisa dicek; U021–U025\nRefleksi spesifik dan berbasis momen percakapan, memisahkan sudah dilaksanakan dari rencana. Pengaruh preferensi dan budaya cukup umum, dan eksekusi nyata belum ada.\n\n\n\nUsulan skor AI: (4 + 3 + 3 + 3 + 4 + 3) / 24 × 100 = 83,33. Ini hanya usulan AI dan memerlukan moderasi dosen. Hasil tujuan (belum tercapai) dilaporkan terpisah dari nilai proses ini.",
     "crumbs": [
       "Beranda",
       "Portofolio UTS",
-      "Laporan UTS KIPP - Sesi 1"
+      "Laporan UTS KIPP 2026 — Versi 2.0"
     ]
   },
   {
     "objectID": "portfolio/UTS/hasil_1_18225121.html#refleksi-dan-lesson-learned-mahasiswa",
     "href": "portfolio/UTS/hasil_1_18225121.html#refleksi-dan-lesson-learned-mahasiswa",
-    "title": "Laporan UTS KIPP - Sesi 1",
+    "title": "Laporan UTS KIPP 2026 — Versi 2.0",
     "section": "Refleksi dan lesson learned mahasiswa",
-    "text": "Refleksi dan lesson learned mahasiswa\n\nDugaan yang dikoreksi: Awalnya saya mengira perubahan metode kerja bisa langsung diterapkan dengan niat baik saja; ternyata rekan yang menjunjung standar (seperti Budi) memerlukan bukti tolok ukur dan prosedur yang jelas.\nStimulus efektif/tidak efektif: Menghargai kekhawatiran dan menawarkan uji coba skala kecil sangat efektif menurunkan resistensi.\nPertumbuhan PASK/ASK diri: Peningkatan nyata pada pemahaman pentingnya struktur waktu dan prosedur pemeriksaan berkala.\nRelasi: Mendengar dan menghargai pandangan rekan kerja sebelum menyusun solusi memperkuat kepercayaan kolektif.\nPelajaran: Kepemimpinan diri dimulai dari kedisiplinan operasional yang dapat diukur dan dikomunikasikan secara transparan.",
+    "text": "Refleksi dan lesson learned mahasiswa\nRingkasan di bawah memakai jawaban mahasiswa sendiri (U016, U021–U025) dan telah dikonfirmasi pada U026.\n\nDugaan yang dikoreksi: Penundaan bukan hanya soal perfeksionisme saat menulis, tetapi juga kurangnya artefak ceklis bersama untuk mengunci komitmen waktu sejak awal (U017). Dugaan awal belum menangkap preferensi prosedural dan kepedulian pada komitmen tertulis (U021).\nStimulus efektif: Pemecahan waktu dan aturan kecil yang menurunkan gesekan memulai, yaitu pemanasan memindahkan poin kasar, blok 30 menit, dan ceklis rubrik. Pada Budi, yang efektif adalah kejujuran batas risiko, kriteria yang bisa diukur, dan langkah cadangan (U024).\nStimulus kurang efektif: Perintah durasi kaku tanpa konteks energi dan target awal 80% di H-3. Pada Budi, ajakan perubahan yang lisan dan abstrak tanpa artefak tertulis (U024).\nPerubahan ASK diri: Attitude lebih terbuka pada kerangka kasar dan batas risiko. Knowledge: checkpoint H-3 bukan final dan kriteria review harus objektif. Skill: bisa menyusun pesan revisi, blok 30 menit, fallback H-2, dan ceklis tertulis dalam skenario (U023).\nPengaruh peran dan lingkungan: Peran sebagai mahasiswa dan kerja kelompok membuat regulasi diri lebih kuat bila diikat ke ceklis yang bisa diperiksa orang lain. Budaya akademik yang menuntut akurasi membuat fallback ke appendix lebih masuk akal daripada mengejar persentase draft (U024). MBTI tidak dilaporkan.\nPelajaran yang diterapkan berikutnya: Mengikat rencana ke dokumen ceklis yang bisa diverifikasi orang lain sejak awal, bukan hanya diucapkan (U016).",
     "crumbs": [
       "Beranda",
       "Portofolio UTS",
-      "Laporan UTS KIPP - Sesi 1"
+      "Laporan UTS KIPP 2026 — Versi 2.0"
     ]
   },
   {
     "objectID": "portfolio/UTS/hasil_1_18225121.html#tindak-lanjut-dan-batas-bukti",
     "href": "portfolio/UTS/hasil_1_18225121.html#tindak-lanjut-dan-batas-bukti",
-    "title": "Laporan UTS KIPP - Sesi 1",
+    "title": "Laporan UTS KIPP 2026 — Versi 2.0",
     "section": "Tindak lanjut dan batas bukti",
-    "text": "Tindak lanjut dan batas bukti\n\n\n\n\n\n\n\n\n\n\n\nLangkah\nPenanggung jawab\nWaktu\nDukungan\nIndikator/cara evaluasi\nStatus rencana/pelaksanaan\n\n\n\n\nMenyusun jadwal time-boxing harian\nFarrel (18225121)\nMinggu 1–2\nKalender digital & alarm\nSelesainya sub-tugas tepat waktu\nRencana aktif",
+    "text": "Tindak lanjut dan batas bukti\n\n\n\n\n\n\n\n\n\n\n\nLangkah\nPenanggung jawab\nWaktu\nDukungan\nIndikator/cara evaluasi\nStatus rencana/pelaksanaan\n\n\n\n\nMenyusun dokumen ceklis tertulis (rubrik tugas, patokan checkpoint H-3 60–65%, review dan validasi angka/referensi di H-2, aturan appendix)\nFarrel (18225121)\nJumat, 18 Desember 2026 (malam ini)\nCatatan tugas, timer 15–30 menit, mode Do Not Disturb\nDokumen ada dan memuat patokan\nRencana\n\n\nCheckpoint draft 60–65%\nFarrel\nH-3 dari tenggat tugas presentasi berikutnya\nBlok kerja 30 menit, HP di luar jangkauan\nCeklis checkpoint tercatat\nRencana\n\n\nReview H-2 dan fallback (verifikasi 15 menit atau appendix)\nFarrel\nH-2 dari tenggat\nSatu teman kelompok atau teman sekelas untuk peer-check 5 menit\nSetiap slide utama lolos rubrik dan angka/referensi valid; tidak ada begadang H-1\nRencana\n\n\n\nPelaksanaan di sesi ini: revisi pesan ke diri, simulasi dialog dengan Budi, evaluasi dugaan A-K-S, blok 30 menit, dan aturan fallback H-2 (U025).\nBatas bukti: transkrip berupa teks, sehingga prosodi dan bahasa tubuh tidak dinilai. Perilaku Budi adalah simulasi chatbot dan tokohnya fiktif. Dalam U025 mahasiswa menyebut Budi sebagai pengingat komitmen. Karena Budi tokoh simulasi, dukungan nyata di laporan ini adalah teman kelompok atau teman sekelas. Perubahan jangka panjang belum dibuktikan, dan tujuan belum diuji pada tugas nyata.",
     "crumbs": [
       "Beranda",
       "Portofolio UTS",
-      "Laporan UTS KIPP - Sesi 1"
+      "Laporan UTS KIPP 2026 — Versi 2.0"
     ]
   },
   {
     "objectID": "portfolio/UTS/hasil_1_18225121.html#bobot-dan-nilai-akhir-uts",
     "href": "portfolio/UTS/hasil_1_18225121.html#bobot-dan-nilai-akhir-uts",
-    "title": "Laporan UTS KIPP - Sesi 1",
+    "title": "Laporan UTS KIPP 2026 — Versi 2.0",
     "section": "Bobot dan nilai akhir UTS",
-    "text": "Bobot dan nilai akhir UTS\n\n\n\nKomponen\nBobot\nNilai komponen\n\n\n\n\nMakalah pra-UTS (paper.qmd)\n10%\nBelum dihitung\n\n\nSesi 1\n18%\n75.00 (Usulan AI)\n\n\nSesi 2a\n18%\nBelum dihitung\n\n\nSesi 2b\n18%\nBelum dihitung\n\n\nSesi 3a\n18%\nBelum dihitung\n\n\nSesi 3b\n18%\nBelum dihitung\n\n\nTotal\n100%\nBelum dihitung\n\n\n\nNilai akhir UTS = Belum dihitung (menunggu seluruh komponen lengkap dan moderasi dosen).",
+    "text": "Bobot dan nilai akhir UTS\n\n\n\nKomponen\nBobot\nNilai komponen\n\n\n\n\nMakalah pra-UTS (paper.qmd)\n10%\nBelum dihitung (nilai dosen)\n\n\nSesi 1\n18%\n83,33 (usulan AI, perlu moderasi dosen)\n\n\nSesi 2a\n18%\nBelum dihitung\n\n\nSesi 2b\n18%\nBelum dihitung\n\n\nSesi 3a\n18%\nBelum dihitung\n\n\nSesi 3b\n18%\nBelum dihitung\n\n\nTotal\n100%\nBelum dihitung\n\n\n\nNilai akhir UTS = 0,10 × M + 0,18 × (S1 + S2a + S2b + S3a + S3b), dengan seluruh nilai komponen pada skala 0–100. Nilai sesi hanya dihitung jika keenam skor sah tersedia. BT berarti belum dapat ditetapkan, bukan nol; komponen yang belum tersedia atau belum dapat dinilai tidak dianggap nol dan bobotnya tidak dinormalisasi ulang. Nilai akhir ditulis Belum dihitung sampai nilai makalah dan kelima sesi tersedia.\nRata-rata sesi 2a/2b dan 3a/3b boleh ditampilkan sebagai ringkasan Kasus 2 dan 3. Kontribusi Kasus 1 adalah 18%, Kasus 2 adalah 36%, dan Kasus 3 adalah 36%; ringkasan kasus tidak dihitung lagi sebagai komponen tambahan.\nRubrik makalah belum ditetapkan dalam dokumen ini. Semua usulan skor AI memerlukan moderasi dosen.",
     "crumbs": [
       "Beranda",
       "Portofolio UTS",
-      "Laporan UTS KIPP - Sesi 1"
+      "Laporan UTS KIPP 2026 — Versi 2.0"
     ]
   },
   {
